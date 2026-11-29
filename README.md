@@ -33,7 +33,7 @@ documented rather than observed.
 
 **`documented_min_ram_mb` and `measured_ram_mb` answer different questions and
 routinely disagree by an order of magnitude.** Vaultwarden documents 256 MB and
-idles at 7 MB; PhotoPrism documents 2048 MB and idles at 102 MB. Neither figure
+idles at 7 MB; PhotoPrism documents 2048 MB and idles at 171 MB. Neither figure
 corrects the other: size a server with the documented minimum, budget for the
 real world with the measured one. A row can carry one, both, or neither.
 

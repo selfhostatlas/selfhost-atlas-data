@@ -7,13 +7,14 @@ adminer,Adminer,database-admin,Apache-2.0 OR GPL-2.0,PHP,true,true,1,128,
 affine,AFFiNE,notes,MIT (client) + AFFiNE EE License (server; Community Edition parts MPL-2.0),TypeScript|Node.js|Rust|PostgreSQL|Redis,true,true,2,2048,notion
 agent-zero,Agent Zero,ai-agent-platforms,MIT,Python|Flask|Docker,true,true,2,2048,
 agentarea,AgentArea,ai-agent-platforms,Apache-2.0,Python|Next.js|Go|Temporal,true,true,4,4096,
+airflow,Apache Airflow,workflow-automation,Apache-2.0,Python|PostgreSQL,true,true,4,4096,
 akaunting,Akaunting,invoicing,BSL-1.1,PHP|Laravel|Vue.js|MariaDB,true,true,2,512,quickbooks
 answer,Apache Answer,forum,Apache-2.0,Go|React,true,true,1,256,
 anythingllm,AnythingLLM,ai-chat-interfaces,MIT,JavaScript|Node.js|React,true,true,2,2048,chatgpt
 appflowy,AppFlowy,notes,AGPL-3.0 (client apps) + AppFlowy Self-Hosted Commercial License (server; free tier),Flutter|Rust|PostgreSQL,true,true,4,2048,notion
 apprise-api,Apprise API,push-notifications,MIT,Python|Django,true,true,1,256,
 appsmith,Appsmith,low-code-internal-tools,Apache-2.0 (Community Edition image; the Commercial edition is a separate image),Java|TypeScript|MongoDB|Redis,true,true,2,8192,retool
-appwrite,Appwrite,backend-baas,BSD-3-Clause,PHP|MongoDB,true,true,3,4096,firebase
+appwrite,Appwrite,backend-baas,BSD-3-Clause,PHP|PostgreSQL,true,true,3,4096,firebase
 arcane,Arcane,container-management,BSD-3-Clause,Go|Svelte|SQLite,true,true,2,256,
 archivebox,ArchiveBox,read-it-later,MIT,Python|SQLite|Chrome|yt-dlp,true,true,2,2048,pocket
 audiobookshelf,Audiobookshelf,media-server,GPL-3.0,JavaScript|Node.js,true,true,2,512,audible
@@ -46,8 +47,10 @@ casdoor,Casdoor,sso-identity,Apache-2.0,Go|React,true,true,2,512,auth0
 changedetection-io,changedetection.io,monitoring,Apache-2.0,Python|Flask,true,true,1,512,
 chatwoot,Chatwoot,helpdesk,MIT core with proprietary enterprise modules,Ruby|Rails|Vue|PostgreSQL,true,true,3,4096,zendesk|intercom
 checkmate,Checkmate,monitoring,AGPL-3.0,TypeScript|Node.js|MongoDB,true,true,2,2048,uptimerobot
+checkmk,Checkmk,monitoring,GPL-2.0,Python|C++|Nagios,true,true,3,2048,datadog
 chhoto-url,Chhoto URL,url-shortener,MIT,Rust|SQLite,true,true,1,32,
 chroma,Chroma,vector-database,Apache-2.0,Rust|Python,true,true,2,2048,pinecone
+clickhouse,ClickHouse,business-intelligence,Apache-2.0,C++,true,true,2,2048,
 cloudbeaver,CloudBeaver,database-admin,Apache-2.0,Java|TypeScript|React,true,true,1,4096,
 code-server,code-server,developer-tools,MIT,TypeScript|Node.js,true,true,1,1024,
 coder,Coder,developer-tools,AGPL-3.0,Go|Terraform|React|PostgreSQL,true,true,3,4096,
@@ -90,6 +93,7 @@ drone,Drone,ci-cd,Drone Non-Commercial License (Enterprise Edition),Go|SQLite,tr
 drupal,Drupal,cms-blogging,GPL-2.0-or-later,PHP|Symfony,true,true,2,512,
 duplicati,Duplicati,backup,MIT,C#|.NET|SQLite,true,true,1,512,
 easy-appointments,Easy!Appointments,scheduling,GPL-3.0,PHP|CodeIgniter|MySQL,true,true,2,1024,
+elasticsearch,Elasticsearch,search-engine,Elastic-2.0,Java|Lucene,true,true,3,4096,algolia|splunk
 emby,Emby,media-server,Proprietary,Proprietary core|.NET,true,true,3,2048,
 endurain,Endurain,fitness,AGPL-3.0,Python|Vue|PostgreSQL,true,true,2,512,
 ente,Ente,photo-backup-gallery,AGPL-3.0,Go|PostgreSQL,true,true,3,1024,google-photos
@@ -142,14 +146,16 @@ gotosocial,GoToSocial,social-network-fediverse,AGPL-3.0,Go|SQLite|PostgreSQL,tru
 grafana,Grafana,observability,AGPL-3.0,Go|TypeScript,true,true,2,1024,datadog
 grav,Grav,cms-blogging,MIT,PHP|Markdown|Twig,true,true,1,256,
 graylog,Graylog,observability,SSPL-1.0,Java|MongoDB|OpenSearch,true,true,5,8192,splunk
+grimmory,Grimmory,e-books-comics,AGPL-3.0,Java|Spring Boot|Angular|MariaDB,true,true,2,1024,
 grist,Grist,no-code-database,Apache-2.0,TypeScript|Node.js|Python,true,true,1,1024,airtable
 grocy,Grocy,inventory,MIT,PHP|Slim|SQLite,true,false,1,256,
 halo,Halo,cms-blogging,GPL-3.0,Java|Spring Boot|Vue,true,true,2,1024,
-harbor,Harbor,container-registry,Apache-2.0,Go|TypeScript|PostgreSQL|Redis|Nginx,true,true,3,4096,
+harbor,Harbor,container-registry,Apache-2.0,Go|TypeScript|PostgreSQL|Valkey|Nginx,true,true,3,4096,
 headscale,Headscale,vpn-mesh-networking,BSD-3-Clause,Go,true,true,3,256,tailscale
 healthchecks,Healthchecks,monitoring,BSD-3-Clause,Python|Django|PostgreSQL,true,true,3,1024,uptimerobot
 hedgedoc,HedgeDoc,notes,AGPL-3.0,Node.js|TypeScript|PostgreSQL,true,true,2,512,
 heimdall,Heimdall,dashboards,MIT,PHP|Laravel|SQLite,true,true,1,256,
+hermes-agent,Hermes Agent,ai-agent-platforms,MIT,Python|TypeScript|SQLite,true,true,2,1024,
 hertzbeat,Apache HertzBeat,monitoring,Apache-2.0,Java|TypeScript|H2,true,true,1,2048,
 heyform,HeyForm,forms-surveys,AGPL-3.0,TypeScript|NestJS|React|MongoDB,true,true,2,1024,
 homarr,Homarr,dashboards,Apache-2.0,TypeScript|Next.js,true,true,1,500,
@@ -169,6 +175,7 @@ invidious,Invidious,video-platform,AGPL-3.0,Crystal|PostgreSQL|Deno,true,true,3,
 invoiceninja,Invoice Ninja,invoicing,Elastic-2.0,PHP|Laravel|MySQL|Redis,true,true,2,2048,quickbooks
 invoiceshelf,InvoiceShelf,invoicing,AGPL-3.0,PHP|Laravel|Vue|SQLite,true,true,2,512,quickbooks
 it-tools,IT Tools,developer-tools,GPL-3.0,TypeScript|Vue,true,true,1,64,
+jackett,Jackett,media-automation,GPL-2.0,C#|.NET,true,true,1,256,
 jan,Jan,ai-chat-interfaces,Apache-2.0,Go,true,true,3,8192,chatgpt
 jellyfin,Jellyfin,media-server,GPL-2.0,C#|.NET,true,true,3,1024,
 jenkins,Jenkins,ci-cd,MIT,Java,true,true,2,256,
@@ -201,6 +208,7 @@ lemmy,Lemmy,social-network-fediverse,AGPL-3.0,Rust|TypeScript|PostgreSQL,true,tr
 librebooking,LibreBooking,scheduling,GPL-3.0,PHP|MySQL,true,true,3,512,
 librechat,LibreChat,ai-chat-interfaces,MIT,TypeScript|React|Node.js|MongoDB,true,true,3,2048,chatgpt
 libredesk,Libredesk,helpdesk,AGPL-3.0,Go|Vue|PostgreSQL|Redis,true,true,2,512,zendesk|intercom
+librenms,LibreNMS,monitoring,GPL-3.0,PHP|Laravel|MariaDB|Redis,true,true,3,2048,datadog
 libresign,LibreSign,e-signature,AGPL-3.0,PHP|Vue|Nextcloud|PostgreSQL,true,true,3,1024,docusign
 librespeed,LibreSpeed,monitoring,LGPL-3.0,JavaScript|PHP,true,true,1,128,
 lidarr,Lidarr,media-automation,GPL-3.0,C#|.NET|React,true,true,2,512,
@@ -214,6 +222,7 @@ linkwarden,Linkwarden,bookmarks,AGPL-3.0,TypeScript|Next.js,true,true,2,4096,poc
 listmonk,listmonk,newsletter,AGPL-3.0,Go|Vue|PostgreSQL,true,true,2,512,mailchimp
 litellm,LiteLLM,ai-chat-interfaces,MIT core with proprietary enterprise modules,Python|FastAPI|PostgreSQL,true,true,2,1024,
 livekit,LiveKit,video-conferencing,Apache-2.0,Go|WebRTC|Pion,true,true,3,512,
+llama-cpp,llama.cpp,ai-chat-interfaces,MIT,C++|C,true,true,2,2048,chatgpt|lm-studio
 lldap,LLDAP,sso-identity,GPL-3.0,Rust|SQLite,true,true,1,128,
 lobehub,LobeHub,ai-chat-interfaces,LobeHub Community License,TypeScript|Next.js|PostgreSQL,true,true,2,2048,chatgpt
 localai,LocalAI,ai-chat-interfaces,MIT,Go,true,true,2,4096,chatgpt|lm-studio
@@ -277,6 +286,7 @@ onetimesecret,Onetime Secret,secrets-management,MIT,Ruby|Valkey|TypeScript,true,
 onlyoffice,ONLYOFFICE Docs,office-suite,AGPL-3.0,JavaScript|C++,true,true,2,4096,microsoft-365|google-workspace
 open-webui,Open WebUI,ai-chat-interfaces,Open WebUI License (modified BSD-3-Clause with a branding clause),Python|Svelte|TypeScript,true,true,2,2048,chatgpt
 openbao,OpenBao,secrets-management,MPL-2.0,Go,true,true,3,256,
+openclaw,OpenClaw,ai-agent-platforms,MIT,TypeScript|Node.js|SQLite,true,true,3,2048,
 opencloud,OpenCloud,file-sync-storage,Apache-2.0,Go,true,true,3,512,dropbox
 opencode,OpenCode,ai-coding-agents,MIT,TypeScript,true,true,2,1024,
 opengist,Opengist,pastebin,AGPL-3.0,Go|Git,true,true,1,256,
@@ -339,6 +349,7 @@ quickwit,Quickwit,search-engine,Apache-2.0,Rust,true,true,2,8192,
 radarr,Radarr,media-automation,GPL-3.0,C#|.NET|React,true,true,2,512,
 radicale,Radicale,scheduling,GPL-3.0,Python,true,true,2,64,
 rallly,Rallly,scheduling,AGPL-3.0,TypeScript|Next.js|PostgreSQL|Prisma,true,true,2,2048,
+rclone,rclone,file-sync-storage,MIT,Go,true,true,2,512,
 readeck,Readeck,read-it-later,AGPL-3.0,Go|SQLite,true,true,1,256,pocket
 recipesage,RecipeSage,recipes,"AGPL-3.0 non-commercial (main repo); selfhost images personal, non-commercial only",TypeScript|Node.js|PostgreSQL|Valkey,true,true,2,1024,
 redash,Redash,business-intelligence,BSD-2-Clause,Python|Flask|React|PostgreSQL|Redis,true,true,3,4096,
@@ -353,6 +364,7 @@ rustdesk,RustDesk,vpn-mesh-networking,AGPL-3.0,Rust|Flutter,true,true,2,256,
 rustypaste,rustypaste,pastebin,MIT,Rust,true,true,1,64,
 rybbit,Rybbit,web-analytics,AGPL-3.0,TypeScript|ClickHouse|PostgreSQL|Redis,true,true,2,2048,google-analytics
 ryot,Ryot,fitness,GPL-3.0,Rust|PostgreSQL,true,true,2,512,
+sabnzbd,SABnzbd,media-automation,GPL-2.0,Python,true,true,2,512,
 saleor,Saleor,e-commerce,BSD-3-Clause,Python|Django|GraphQL|PostgreSQL|Celery,true,true,4,4096,shopify
 saltcorn,Saltcorn,low-code-internal-tools,MIT,Node.js|TypeScript|PostgreSQL,true,true,2,1024,airtable|retool
 screego,Screego,video-conferencing,GPL-3.0,Go|React|WebRTC|Pion,true,true,2,128,
@@ -374,6 +386,8 @@ snipe-it,Snipe-IT,inventory,AGPL-3.0,PHP|Laravel|MariaDB,true,true,2,1024,
 soft-serve,Soft Serve,code-hosting,MIT,Go,true,true,2,256,
 solidinvoice,SolidInvoice,invoicing,MIT,PHP|Symfony|SQLite,true,true,1,2048,
 solidtime,solidtime,time-tracking,AGPL-3.0,PHP|Laravel|Vue|PostgreSQL,true,true,3,1024,
+solr,Apache Solr,search-engine,Apache-2.0,Java|Lucene,true,true,3,1024,algolia
+sonarqube,SonarQube Community Build,developer-tools,LGPL-3.0 (analyzers under SSALv1; paid editions are separate images),Java|Elasticsearch|PostgreSQL,true,true,3,4096,
 sonarr,Sonarr,media-automation,GPL-3.0,C#|.NET|React,true,true,2,512,
 sonic,Sonic,search-engine,MPL-2.0,Rust|RocksDB,true,true,2,64,
 sparkyfitness,SparkyFitness,fitness,"Source-available, non-commercial use only (commercial use needs the author's permission)",Node.js|React|PostgreSQL,true,true,2,512,
@@ -431,6 +445,7 @@ wallos,Wallos,personal-finance,GPL-3.0,PHP|SQLite,true,true,1,128,
 wanderer,wanderer,fitness,AGPL-3.0,Svelte|Go|PocketBase|Meilisearch,true,true,2,1024,
 wastebin,wastebin,pastebin,MIT,Rust|SQLite,true,true,1,64,
 wbo,WBO,whiteboard,AGPL-3.0,Node.js|JavaScript,true,true,1,128,
+wealthfolio,Wealthfolio,personal-finance,AGPL-3.0,Rust|TypeScript|React|SQLite,true,true,2,512,
 weaviate,Weaviate,vector-database,BSD-3-Clause core with proprietary wl/ enterprise modules,Go,true,true,2,1024,pinecone
 wekan,WeKan,project-management,MIT,JavaScript|Meteor|FerretDB|SQLite,true,true,2,2048,trello
 wg-easy,wg-easy,vpn-mesh-networking,AGPL-3.0,TypeScript|Node.js,true,true,2,256,tailscale

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-14T18:53:40.827Z",
+  "generated_at": "2026-11-29T00:34:26.638Z",
   "license": "CC-BY-4.0",
   "attribution": "SelfHost Atlas — https://selfhostatlas.com",
-  "record_count": 457,
+  "record_count": 472,
   "records": [
     {
       "slug": "2fauth",
@@ -139,6 +139,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "airflow",
+      "title": "Apache Airflow",
+      "category": "workflow-automation",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 4,
+      "documented_min_ram_mb": 4096,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "akaunting",
       "title": "Akaunting",
       "category": "invoicing",
@@ -249,7 +264,7 @@
       "license": "BSD-3-Clause",
       "stack": [
         "PHP",
-        "MongoDB"
+        "PostgreSQL"
       ],
       "is_self_hostable": true,
       "is_docker_ready": true,
@@ -794,6 +809,24 @@
       ]
     },
     {
+      "slug": "checkmk",
+      "title": "Checkmk",
+      "category": "monitoring",
+      "license": "GPL-2.0",
+      "stack": [
+        "Python",
+        "C++",
+        "Nagios"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": [
+        "datadog"
+      ]
+    },
+    {
       "slug": "chhoto-url",
       "title": "Chhoto URL",
       "category": "url-shortener",
@@ -824,6 +857,20 @@
       "alternative_to_saas": [
         "pinecone"
       ]
+    },
+    {
+      "slug": "clickhouse",
+      "title": "ClickHouse",
+      "category": "business-intelligence",
+      "license": "Apache-2.0",
+      "stack": [
+        "C++"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
     },
     {
       "slug": "cloudbeaver",
@@ -1511,6 +1558,24 @@
       "difficulty": 2,
       "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
+    },
+    {
+      "slug": "elasticsearch",
+      "title": "Elasticsearch",
+      "category": "search-engine",
+      "license": "Elastic-2.0",
+      "stack": [
+        "Java",
+        "Lucene"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 4096,
+      "alternative_to_saas": [
+        "algolia",
+        "splunk"
+      ]
     },
     {
       "slug": "emby",
@@ -2372,6 +2437,23 @@
       ]
     },
     {
+      "slug": "grimmory",
+      "title": "Grimmory",
+      "category": "e-books-comics",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "MariaDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "grist",
       "title": "Grist",
       "category": "no-code-database",
@@ -2430,7 +2512,7 @@
         "Go",
         "TypeScript",
         "PostgreSQL",
-        "Redis",
+        "Valkey",
         "Nginx"
       ],
       "is_self_hostable": true,
@@ -2503,6 +2585,22 @@
       "is_docker_ready": true,
       "difficulty": 1,
       "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "hermes-agent",
+      "title": "Hermes Agent",
+      "category": "ai-agent-platforms",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
     },
     {
@@ -2823,6 +2921,21 @@
       "is_docker_ready": true,
       "difficulty": 1,
       "documented_min_ram_mb": 64,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "jackett",
+      "title": "Jackett",
+      "category": "media-automation",
+      "license": "GPL-2.0",
+      "stack": [
+        "C#",
+        ".NET"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
       "alternative_to_saas": []
     },
     {
@@ -3360,6 +3473,25 @@
       ]
     },
     {
+      "slug": "librenms",
+      "title": "LibreNMS",
+      "category": "monitoring",
+      "license": "GPL-3.0",
+      "stack": [
+        "PHP",
+        "Laravel",
+        "MariaDB",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": [
+        "datadog"
+      ]
+    },
+    {
       "slug": "libresign",
       "title": "LibreSign",
       "category": "e-signature",
@@ -3572,6 +3704,24 @@
       "difficulty": 3,
       "documented_min_ram_mb": 512,
       "alternative_to_saas": []
+    },
+    {
+      "slug": "llama-cpp",
+      "title": "llama.cpp",
+      "category": "ai-chat-interfaces",
+      "license": "MIT",
+      "stack": [
+        "C++",
+        "C"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": [
+        "chatgpt",
+        "lm-studio"
+      ]
     },
     {
       "slug": "lldap",
@@ -4626,6 +4776,22 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "openclaw",
+      "title": "OpenClaw",
+      "category": "ai-agent-platforms",
+      "license": "MIT",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "opencloud",
       "title": "OpenCloud",
       "category": "file-sync-storage",
@@ -5653,6 +5819,20 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "rclone",
+      "title": "rclone",
+      "category": "file-sync-storage",
+      "license": "MIT",
+      "stack": [
+        "Go"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "readeck",
       "title": "Readeck",
       "category": "read-it-later",
@@ -5873,6 +6053,20 @@
       "stack": [
         "Rust",
         "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "sabnzbd",
+      "title": "SABnzbd",
+      "category": "media-automation",
+      "license": "GPL-2.0",
+      "stack": [
+        "Python"
       ],
       "is_self_hostable": true,
       "is_docker_ready": true,
@@ -6231,6 +6425,39 @@
       "is_docker_ready": true,
       "difficulty": 3,
       "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "solr",
+      "title": "Apache Solr",
+      "category": "search-engine",
+      "license": "Apache-2.0",
+      "stack": [
+        "Java",
+        "Lucene"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": [
+        "algolia"
+      ]
+    },
+    {
+      "slug": "sonarqube",
+      "title": "SonarQube Community Build",
+      "category": "developer-tools",
+      "license": "LGPL-3.0 (analyzers under SSALv1; paid editions are separate images)",
+      "stack": [
+        "Java",
+        "Elasticsearch",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 4096,
       "alternative_to_saas": []
     },
     {
@@ -7170,6 +7397,23 @@
       "is_docker_ready": true,
       "difficulty": 1,
       "documented_min_ram_mb": 128,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "wealthfolio",
+      "title": "Wealthfolio",
+      "category": "personal-finance",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Rust",
+        "TypeScript",
+        "React",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
       "alternative_to_saas": []
     },
     {
