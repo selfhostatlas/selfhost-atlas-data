@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-11-29T00:34:26.432Z",
+  "generated_at": "2026-12-08T10:34:09.739Z",
   "license": "CC-BY-4.0",
   "attribution": "SelfHost Atlas — https://selfhostatlas.com",
   "methodology": "https://selfhostatlas.com/how-we-test",
-  "record_count": 472,
+  "record_count": 524,
   "records": [
     {
       "slug": "2fauth",
@@ -16,13 +16,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 40,
       "measured_disk_mb": 202,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "activepieces",
@@ -34,13 +34,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 858,
-      "measured_disk_mb": 2800,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-28",
-      "content_updated": "2026-09-18"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 2203,
+      "measured_disk_mb": 2347,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "actual-budget",
@@ -70,13 +70,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-14",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 11,
       "measured_disk_mb": 109,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "adminer",
@@ -88,13 +88,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 107,
       "measured_disk_mb": 757,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "affine",
@@ -124,13 +124,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1201,
       "measured_disk_mb": 11978,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "agentarea",
@@ -196,13 +196,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 158,
       "measured_disk_mb": 202,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "anythingllm",
@@ -250,13 +250,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 108,
       "measured_disk_mb": 510,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "appsmith",
@@ -304,13 +304,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 123,
       "measured_disk_mb": 229,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "archivebox",
@@ -322,13 +322,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 339,
       "measured_disk_mb": 4200,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "audiobookshelf",
@@ -385,6 +385,24 @@
       "content_updated": "2026-07-13"
     },
     {
+      "slug": "baby-buddy",
+      "title": "Baby Buddy",
+      "category": "fitness",
+      "license": "BSD-2-Clause",
+      "repo_url": "https://github.com/babybuddy/babybuddy",
+      "website_url": "https://docs.baby-buddy.net",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 132,
+      "measured_disk_mb": 563,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "backrest",
       "title": "Backrest",
       "category": "backup",
@@ -394,13 +412,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 9,
       "measured_disk_mb": 301,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bagisto",
@@ -412,13 +430,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 482,
       "measured_disk_mb": 3397,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bar-assistant",
@@ -448,13 +466,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 8,
       "measured_disk_mb": 50,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "baserow",
@@ -484,13 +502,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 173,
       "measured_disk_mb": 613,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bentopdf",
@@ -565,6 +583,24 @@
       "content_updated": "2026-08-26"
     },
     {
+      "slug": "blinko",
+      "title": "Blinko",
+      "category": "notes",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/blinkospace/blinko",
+      "website_url": "https://blinko.space",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 165,
+      "measured_disk_mb": 2334,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "blocky",
       "title": "Blocky",
       "category": "network-wide-ad-blocking",
@@ -574,13 +610,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 18,
       "measured_disk_mb": 48,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bolt-diy",
@@ -617,6 +653,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
       "content_updated": "2026-11-07"
+    },
+    {
+      "slug": "bookorbit",
+      "title": "BookOrbit",
+      "category": "e-books-comics",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/bookorbit/bookorbit",
+      "website_url": "https://bookorbit.app",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 258,
+      "measured_disk_mb": 2051,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bookstack",
@@ -682,13 +736,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 204,
       "measured_disk_mb": 346,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-08-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "bunkerweb",
@@ -700,13 +754,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 341,
       "measured_disk_mb": 2240,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "bytebase",
+      "title": "Bytebase",
+      "category": "database-admin",
+      "license": "MIT core with proprietary enterprise modules",
+      "repo_url": "https://github.com/bytebase/bytebase",
+      "website_url": "https://www.bytebase.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 4096,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 270,
+      "measured_disk_mb": 534,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "caddy",
@@ -736,13 +808,13 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-09-29",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "calibre-web",
@@ -754,13 +826,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 147,
       "measured_disk_mb": 1090,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "calibre-web-automated",
@@ -772,13 +844,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 164,
       "measured_disk_mb": 2367,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "caprover",
@@ -808,13 +880,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 480,
       "measured_disk_mb": 1499,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "changedetection-io",
@@ -833,6 +905,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
       "content_updated": "2026-09-29"
+    },
+    {
+      "slug": "chartdb",
+      "title": "ChartDB",
+      "category": "database-admin",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/chartdb/chartdb",
+      "website_url": "https://chartdb.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 5,
+      "measured_disk_mb": 228,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
     },
     {
       "slug": "chatwoot",
@@ -916,13 +1006,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 11,
       "measured_disk_mb": 789,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "clickhouse",
@@ -934,13 +1024,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 143,
       "measured_disk_mb": 1157,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "cloudbeaver",
@@ -952,13 +1042,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 213,
       "measured_disk_mb": 1109,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "code-server",
@@ -1060,12 +1150,12 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-07",
       "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 40,
+      "measured_ram_mb": 16,
       "measured_disk_mb": 5321,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-08",
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
       "content_updated": "2026-11-08"
     },
     {
@@ -1105,6 +1195,42 @@
       "content_updated": "2026-09-29"
     },
     {
+      "slug": "coroot",
+      "title": "Coroot",
+      "category": "observability",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/coroot/coroot",
+      "website_url": "https://coroot.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 4096,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 700,
+      "measured_disk_mb": 2568,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
+    },
+    {
+      "slug": "crawl4ai",
+      "title": "Crawl4AI",
+      "category": "developer-tools",
+      "license": "Apache-2.0 (with an attribution clause)",
+      "repo_url": "https://github.com/unclecode/crawl4ai",
+      "website_url": "https://docs.crawl4ai.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 4096,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 579,
+      "measured_disk_mb": 7940,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "crowdsec",
       "title": "CrowdSec",
       "category": "security",
@@ -1114,13 +1240,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 38,
       "measured_disk_mb": 585,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "cyberchef",
@@ -1141,6 +1267,24 @@
       "content_updated": "2026-11-07"
     },
     {
+      "slug": "dagu",
+      "title": "Dagu",
+      "category": "workflow-automation",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/dagucloud/dagu",
+      "website_url": "https://dagu.sh",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 59,
+      "measured_disk_mb": 635,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "dashy",
       "title": "Dashy",
       "category": "dashboards",
@@ -1150,13 +1294,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 40,
       "measured_disk_mb": 512,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dataease",
@@ -1168,13 +1312,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1569,
       "measured_disk_mb": 1996,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "davis",
@@ -1186,13 +1330,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 154,
-      "measured_disk_mb": 1178,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 178,
+      "measured_disk_mb": 1031,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "dawarich",
+      "title": "Dawarich",
+      "category": "fitness",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/Freika/dawarich",
+      "website_url": "https://dawarich.app",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 2048,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 391,
+      "measured_disk_mb": 2922,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dbgate",
@@ -1204,13 +1366,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 62,
       "measured_disk_mb": 1201,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "defectdojo",
@@ -1258,13 +1420,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 1787,
-      "measured_disk_mb": 11180,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 2351,
+      "measured_disk_mb": 11369,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-11-30",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "directus",
@@ -1303,6 +1465,24 @@
       "content_updated": "2026-10-14"
     },
     {
+      "slug": "dispatcharr",
+      "title": "Dispatcharr",
+      "category": "media-server",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/Dispatcharr/Dispatcharr",
+      "website_url": "https://dispatcharr.tv",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 2048,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 1126,
+      "measured_disk_mb": 3826,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "distribution",
       "title": "Distribution (Docker Registry)",
       "category": "container-registry",
@@ -1312,13 +1492,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 12,
       "measured_disk_mb": 188,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dittofeed",
@@ -1366,13 +1546,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 14,
       "measured_disk_mb": 117,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dockge",
@@ -1438,13 +1618,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-10-24",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 453,
       "measured_disk_mb": 2697,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "docuseal",
@@ -1456,13 +1636,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 208,
       "measured_disk_mb": 1466,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dokku",
@@ -1510,13 +1690,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 21,
       "measured_disk_mb": 867,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-18"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dolibarr",
@@ -1528,13 +1708,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 217,
       "measured_disk_mb": 1755,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "domoticz",
@@ -1564,13 +1744,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 26,
       "measured_disk_mb": 126,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "dozzle",
@@ -1582,13 +1762,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 12,
       "measured_disk_mb": 83,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "drawio",
@@ -1654,13 +1834,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 42,
       "measured_disk_mb": 1508,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "duplicati",
@@ -1672,13 +1852,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 103,
       "measured_disk_mb": 683,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "easy-appointments",
@@ -1690,13 +1870,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 455,
       "measured_disk_mb": 2112,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "elasticsearch",
@@ -1708,13 +1888,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 1414,
       "measured_disk_mb": 2156,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "element-web",
+      "title": "Element Web",
+      "category": "team-chat",
+      "license": "AGPL-3.0-or-later OR GPL-3.0-or-later (commercial license also offered)",
+      "repo_url": "https://github.com/element-hq/element-web",
+      "website_url": "https://element.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 5,
+      "measured_disk_mb": 328,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "emby",
@@ -1726,13 +1924,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 146,
       "measured_disk_mb": 1290,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "endurain",
@@ -1744,13 +1942,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 222,
       "measured_disk_mb": 1742,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "ente",
@@ -1834,13 +2032,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 118,
-      "measured_disk_mb": 1863,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-12",
-      "content_updated": "2026-08-05"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 179,
+      "measured_disk_mb": 1725,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "ethercalc",
@@ -1852,13 +2050,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 41,
       "measured_disk_mb": 2110,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "etherpad",
@@ -1888,13 +2086,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 31,
       "measured_disk_mb": 129,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "evershop",
@@ -1906,13 +2104,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 385,
       "measured_disk_mb": 1880,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "excalidraw",
@@ -1942,13 +2140,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 9,
       "measured_disk_mb": 109,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "faraday",
@@ -2014,13 +2212,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 283,
       "measured_disk_mb": 1436,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "fittrackee",
+      "title": "FitTrackee",
+      "category": "fitness",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/SamR1/FitTrackee",
+      "website_url": "https://docs.fittrackee.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 209,
+      "measured_disk_mb": 1317,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "flarum",
@@ -2041,6 +2257,42 @@
       "content_updated": "2026-10-14"
     },
     {
+      "slug": "flatnotes",
+      "title": "flatnotes",
+      "category": "notes",
+      "license": "MIT",
+      "repo_url": "https://github.com/dullage/flatnotes",
+      "website_url": "https://github.com/dullage/flatnotes",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 128,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 49,
+      "measured_disk_mb": 367,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "flipt",
+      "title": "Flipt",
+      "category": "developer-tools",
+      "license": "FCL-1.0-MIT",
+      "repo_url": "https://github.com/flipt-io/flipt",
+      "website_url": "https://flipt.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 16,
+      "measured_disk_mb": 158,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "flowise",
       "title": "Flowise",
       "category": "ai-agent-platforms",
@@ -2050,13 +2302,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 697,
       "measured_disk_mb": 9525,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "forgejo",
@@ -2086,13 +2338,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1014,
       "measured_disk_mb": 4385,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "frappe-crm",
@@ -2122,13 +2374,13 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "freshrss",
@@ -2158,13 +2410,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 231,
       "measured_disk_mb": 1905,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "frigate",
@@ -2183,6 +2435,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
       "content_updated": "2026-11-07"
+    },
+    {
+      "slug": "frp",
+      "title": "frp",
+      "category": "vpn-mesh-networking",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/fatedier/frp",
+      "website_url": "https://gofrp.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 11,
+      "measured_disk_mb": 43,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "fusion",
@@ -2230,13 +2500,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 437,
       "measured_disk_mb": 1142,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gaseous",
@@ -2320,13 +2590,13 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-08-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-08-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gitea",
@@ -2356,13 +2626,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 16384,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-11-30",
       "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 796,
-      "measured_disk_mb": 5824,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-12",
-      "content_updated": "2026-08-28"
+      "measured_ram_mb": 3589,
+      "measured_disk_mb": 5218,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-11-30",
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "glance",
@@ -2374,13 +2644,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 6,
       "measured_disk_mb": 34,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "glances",
@@ -2392,13 +2662,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-08-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-08-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "glitchtip",
@@ -2428,13 +2698,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 641,
       "measured_disk_mb": 2996,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "goalert",
@@ -2463,14 +2733,14 @@
       "website_url": "https://www.goatcounter.com",
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
-      "install_verified_os": null,
-      "install_verified_date": null,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": null,
-      "measured_disk_mb": null,
-      "measured_box": null,
-      "measured_on": null,
-      "content_updated": "2026-09-18"
+      "measured_ram_mb": 37,
+      "measured_disk_mb": 55,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gocd",
@@ -2482,13 +2752,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 966,
       "measured_disk_mb": 1034,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gogs",
@@ -2500,13 +2770,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 39,
       "measured_disk_mb": 181,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-08-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gokapi",
@@ -2518,13 +2788,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 5,
       "measured_disk_mb": 93,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "gonic",
+      "title": "gonic",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/sentriz/gonic",
+      "website_url": "https://github.com/sentriz/gonic",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 128,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 12,
+      "measured_disk_mb": 620,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "goose",
@@ -2572,13 +2860,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 6,
       "measured_disk_mb": 202,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-07-15"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "gotosocial",
@@ -2626,13 +2914,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 54,
       "measured_disk_mb": 316,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "graylog",
@@ -2680,13 +2968,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 246,
       "measured_disk_mb": 1381,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "grocy",
@@ -2698,13 +2986,31 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 21,
       "measured_disk_mb": 405,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "guacamole",
+      "title": "Apache Guacamole",
+      "category": "security",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/apache/guacamole-server",
+      "website_url": "https://guacamole.apache.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 251,
+      "measured_disk_mb": 2152,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
     },
     {
       "slug": "halo",
@@ -2716,13 +3022,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 491,
       "measured_disk_mb": 1355,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "harbor",
@@ -2788,13 +3094,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 138,
       "measured_disk_mb": 1304,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "heimdall",
@@ -2806,13 +3112,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 146,
       "measured_disk_mb": 482,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "hermes-agent",
@@ -2842,13 +3148,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1330,
       "measured_disk_mb": 1647,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "heyform",
@@ -2860,13 +3166,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 239,
       "measured_disk_mb": 2597,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "homarr",
@@ -2914,13 +3220,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 18,
       "measured_disk_mb": 204,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "homebridge",
+      "title": "Homebridge",
+      "category": "home-automation",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/homebridge/homebridge",
+      "website_url": "https://homebridge.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 160,
+      "measured_disk_mb": 1398,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "homepage",
@@ -2932,13 +3256,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 102,
       "measured_disk_mb": 347,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "homer",
@@ -2950,13 +3274,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2,
       "measured_disk_mb": 24,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "hoppscotch",
@@ -2968,13 +3292,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": 433,
-      "measured_disk_mb": 7331,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
-      "measured_on": "2026-10-14",
+      "measured_ram_mb": 249,
+      "measured_disk_mb": 1853,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
       "content_updated": "2026-10-14"
+    },
+    {
+      "slug": "hortusfox",
+      "title": "HortusFox",
+      "category": "inventory",
+      "license": "MIT",
+      "repo_url": "https://github.com/danielbrendel/hortusfox-web",
+      "website_url": "https://www.hortusfox.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 118,
+      "measured_disk_mb": 1788,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "huginn",
@@ -2986,13 +3328,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 940,
       "measured_disk_mb": 4692,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "huly",
@@ -3004,7 +3346,7 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-11-30",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 3699,
       "measured_disk_mb": 9813,
@@ -3022,13 +3364,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 663,
       "measured_disk_mb": 2897,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "idempiere",
@@ -3047,6 +3389,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
       "content_updated": "2026-11-08"
+    },
+    {
+      "slug": "ihatemoney",
+      "title": "I Hate Money",
+      "category": "personal-finance",
+      "license": "BSD-3-Clause style with an added beer clause",
+      "repo_url": "https://github.com/spiral-project/ihatemoney",
+      "website_url": "https://ihatemoney.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 112,
+      "measured_disk_mb": 240,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "immich",
@@ -3094,13 +3454,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 697,
       "measured_disk_mb": 2714,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "invidious",
@@ -3112,12 +3472,12 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-07",
       "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 430,
-      "measured_disk_mb": 958,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-08",
+      "measured_ram_mb": 140,
+      "measured_disk_mb": 959,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
       "content_updated": "2026-11-27"
     },
     {
@@ -3148,13 +3508,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-28",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 111,
       "measured_disk_mb": 710,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-11-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "it-tools",
@@ -3193,6 +3553,24 @@
       "content_updated": "2026-11-27"
     },
     {
+      "slug": "jaeger",
+      "title": "Jaeger",
+      "category": "observability",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/jaegertracing/jaeger",
+      "website_url": "https://www.jaegertracing.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 14,
+      "measured_disk_mb": 2350,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "jan",
       "title": "Jan",
       "category": "ai-chat-interfaces",
@@ -3229,6 +3607,24 @@
       "content_updated": "2026-07-13"
     },
     {
+      "slug": "jelu",
+      "title": "Jelu",
+      "category": "e-books-comics",
+      "license": "MIT",
+      "repo_url": "https://github.com/bayang/jelu",
+      "website_url": "https://bayang.github.io/jelu-web/",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 407,
+      "measured_disk_mb": 2429,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "jenkins",
       "title": "Jenkins",
       "category": "ci-cd",
@@ -3238,13 +3634,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 492,
-      "measured_disk_mb": 758,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
-      "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "measured_ram_mb": 714,
+      "measured_disk_mb": 760,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "jitsi-meet",
@@ -3292,13 +3688,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 348,
       "measured_disk_mb": 1561,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "kafka-ui",
+      "title": "Kafbat UI",
+      "category": "database-admin",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/kafbat/kafka-ui",
+      "website_url": "https://kafbat.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 2048,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 628,
+      "measured_disk_mb": 1258,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kamal",
@@ -3400,13 +3814,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 291,
       "measured_disk_mb": 897,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kener",
@@ -3418,13 +3832,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 401,
       "measured_disk_mb": 845,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kestra",
@@ -3436,13 +3850,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1180,
       "measured_disk_mb": 8292,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "keycloak",
@@ -3472,13 +3886,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1833,
       "measured_disk_mb": 2761,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kimai",
@@ -3508,13 +3922,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 403,
       "measured_disk_mb": 1408,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "koel",
@@ -3526,13 +3940,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 88,
       "measured_disk_mb": 2423,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "koillection",
+      "title": "Koillection",
+      "category": "inventory",
+      "license": "MIT",
+      "repo_url": "https://github.com/benjaminjonard/koillection",
+      "website_url": "https://github.com/benjaminjonard/koillection/wiki",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 220,
+      "measured_disk_mb": 2781,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "komga",
@@ -3544,13 +3976,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 406,
       "measured_disk_mb": 717,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "komodo",
@@ -3562,13 +3994,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 110,
       "measured_disk_mb": 3794,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kopia",
@@ -3598,13 +4030,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 3072,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": 466,
-      "measured_disk_mb": 8238,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-29",
-      "content_updated": "2026-08-08"
+      "measured_ram_mb": 454,
+      "measured_disk_mb": 8141,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "kutt",
@@ -3616,13 +4048,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 156,
       "measured_disk_mb": 471,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "lago",
@@ -3652,13 +4084,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1229,
       "measured_disk_mb": 3452,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "langfuse",
@@ -3670,13 +4102,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2657,
       "measured_disk_mb": 5293,
       "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0",
       "measured_on": "2026-10-12",
-      "content_updated": "2026-10-12"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "leantime",
@@ -3706,13 +4138,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 250,
       "measured_disk_mb": 2646,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "librebooking",
@@ -3724,13 +4156,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
       "measured_ram_mb": 151,
       "measured_disk_mb": 2536,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "librechat",
@@ -3760,13 +4192,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 98,
       "measured_disk_mb": 581,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "librenms",
@@ -3796,13 +4228,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 231,
       "measured_disk_mb": 3559,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "librespeed",
@@ -3814,13 +4246,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 16,
       "measured_disk_mb": 817,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "lidarr",
@@ -3832,13 +4264,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 111,
       "measured_disk_mb": 415,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "lightdash",
@@ -3868,13 +4300,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 124,
       "measured_disk_mb": 1856,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "linkace",
@@ -3886,13 +4318,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 193,
       "measured_disk_mb": 1560,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "linkbreeze",
@@ -3904,13 +4336,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 68,
       "measured_disk_mb": 395,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "linkding",
@@ -3922,13 +4354,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 148,
       "measured_disk_mb": 566,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-07-13"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "linkstack",
@@ -3940,13 +4372,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 83,
       "measured_disk_mb": 480,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "linkwarden",
@@ -3994,13 +4426,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 610,
       "measured_disk_mb": 2359,
       "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0",
       "measured_on": "2026-10-12",
-      "content_updated": "2026-10-12"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "livekit",
@@ -4030,13 +4462,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 850,
       "measured_disk_mb": 1517,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "lldap",
@@ -4102,13 +4534,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 259,
       "measured_disk_mb": 2344,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "loki",
@@ -4120,13 +4552,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-11-30",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 47,
       "measured_disk_mb": 202,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "lowcoder",
@@ -4138,13 +4570,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1377,
       "measured_disk_mb": 3340,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "lubelogger",
+      "title": "LubeLogger",
+      "category": "inventory",
+      "license": "MIT",
+      "repo_url": "https://github.com/hargata/lubelog",
+      "website_url": "https://lubelogger.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 42,
+      "measured_disk_mb": 393,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "lychee",
@@ -4156,13 +4606,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 279,
       "measured_disk_mb": 2710,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mailcow",
@@ -4192,13 +4642,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 7,
       "measured_disk_mb": 51,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mailu",
@@ -4217,6 +4667,24 @@
       "measured_box": null,
       "measured_on": null,
       "content_updated": "2026-07-25"
+    },
+    {
+      "slug": "maintainerr",
+      "title": "Maintainerr",
+      "category": "media-automation",
+      "license": "MIT",
+      "repo_url": "https://github.com/Maintainerr/Maintainerr",
+      "website_url": "https://maintainerr.info",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 208,
+      "measured_disk_mb": 681,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "manticore",
@@ -4264,13 +4732,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 273,
       "measured_disk_mb": 3412,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "matomo",
@@ -4336,13 +4804,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1732,
       "measured_disk_mb": 4836,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mayan-edms",
@@ -4354,13 +4822,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 3842,
       "measured_disk_mb": 3512,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mealie",
@@ -4372,13 +4840,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 202,
       "measured_disk_mb": 1702,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mediacms",
@@ -4390,13 +4858,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 2254,
       "measured_disk_mb": 2766,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mediawiki",
@@ -4408,13 +4876,13 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 106,
       "measured_disk_mb": 2188,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-18"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "medusa",
@@ -4471,6 +4939,24 @@
       "content_updated": "2026-09-29"
     },
     {
+      "slug": "meshcentral",
+      "title": "MeshCentral",
+      "category": "security",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/Ylianst/MeshCentral",
+      "website_url": "https://meshcentral.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 80,
+      "measured_disk_mb": 1087,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "metabase",
       "title": "Metabase",
       "category": "business-intelligence",
@@ -4480,13 +4966,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1704,
       "measured_disk_mb": 3129,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-14",
-      "content_updated": "2026-10-14"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "metube",
@@ -4498,13 +4984,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 62,
       "measured_disk_mb": 1140,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "microbin",
@@ -4552,13 +5038,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 49,
       "measured_disk_mb": 715,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mirotalk",
@@ -4570,13 +5056,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 129,
       "measured_disk_mb": 591,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "misskey",
@@ -4606,13 +5092,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 183,
       "measured_disk_mb": 1589,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-08-04"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mosquitto",
@@ -4624,13 +5110,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 3,
       "measured_disk_mb": 40,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "music-assistant",
+      "title": "Music Assistant",
+      "category": "media-server",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/music-assistant/server",
+      "website_url": "https://www.music-assistant.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 375,
+      "measured_disk_mb": 3116,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "mybb",
@@ -4642,13 +5146,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 45,
       "measured_disk_mb": 683,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "n8n",
@@ -4687,6 +5191,24 @@
       "content_updated": "2026-09-19"
     },
     {
+      "slug": "netalertx",
+      "title": "NetAlertX",
+      "category": "monitoring",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/netalertx/NetAlertX",
+      "website_url": "https://netalertx.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 131,
+      "measured_disk_mb": 490,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
+    },
+    {
       "slug": "netbird",
       "title": "NetBird",
       "category": "vpn-mesh-networking",
@@ -4714,13 +5236,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-08",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1361,
       "measured_disk_mb": 1708,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "netdata",
@@ -4739,6 +5261,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
       "content_updated": "2026-07-14"
+    },
+    {
+      "slug": "new-api",
+      "title": "New API",
+      "category": "ai-chat-interfaces",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/QuantumNous/new-api",
+      "website_url": "https://www.newapi.ai",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 73,
+      "measured_disk_mb": 1112,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nextcloud",
@@ -4786,13 +5326,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2269,
       "measured_disk_mb": 1728,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nginx-proxy-manager",
@@ -4822,13 +5362,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 57,
       "measured_disk_mb": 429,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nhost",
@@ -4840,13 +5380,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 510,
       "measured_disk_mb": 3137,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-07-15"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nocobase",
@@ -4894,13 +5434,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 78,
       "measured_disk_mb": 975,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-18"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nodebb",
@@ -4912,13 +5452,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 217,
       "measured_disk_mb": 3014,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "nopcommerce",
@@ -4930,13 +5470,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 233,
       "measured_disk_mb": 1955,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "norish",
@@ -4948,13 +5488,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 495,
       "measured_disk_mb": 2016,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "novu",
@@ -5002,13 +5542,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 4,
       "measured_disk_mb": 67,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "odoo",
@@ -5056,13 +5596,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-07-25",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-08-14"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "once-campfire",
@@ -5092,13 +5632,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 637,
       "measured_disk_mb": 1271,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-08-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "onetimesecret",
@@ -5110,13 +5650,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 380,
       "measured_disk_mb": 809,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "onlyoffice",
@@ -5135,6 +5675,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
       "content_updated": "2026-09-29"
+    },
+    {
+      "slug": "open-notebook",
+      "title": "Open Notebook",
+      "category": "ai-chat-interfaces",
+      "license": "MIT",
+      "repo_url": "https://github.com/lfnovo/open-notebook",
+      "website_url": "https://www.open-notebook.ai",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 2048,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 365,
+      "measured_disk_mb": 2480,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "open-webui",
@@ -5236,13 +5794,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 24,
       "measured_disk_mb": 136,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "openhab",
@@ -5254,13 +5812,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 512,
       "measured_disk_mb": 1406,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "openhands",
@@ -5380,13 +5938,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 278,
       "measured_disk_mb": 1751,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "orocrm",
@@ -5416,13 +5974,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 213,
       "measured_disk_mb": 2067,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "outline",
@@ -5452,13 +6010,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 132,
       "measured_disk_mb": 295,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "owncloud",
@@ -5470,13 +6028,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-10-24",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 245,
       "measured_disk_mb": 316,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pairdrop",
@@ -5560,13 +6118,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 261,
       "measured_disk_mb": 1316,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "part-db",
@@ -5578,13 +6136,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 180,
       "measured_disk_mb": 1043,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "passbolt",
@@ -5614,13 +6172,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 327,
       "measured_disk_mb": 738,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pastefy",
@@ -5650,12 +6208,12 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 100,
-      "measured_disk_mb": 10454,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
-      "measured_on": "2026-10-14",
+      "measured_ram_mb": 98,
+      "measured_disk_mb": 4205,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
       "content_updated": "2026-10-14"
     },
     {
@@ -5668,13 +6226,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 87,
       "measured_disk_mb": 260,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "peertube",
@@ -5704,13 +6262,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2150,
       "measured_disk_mb": 5163,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "perplexica",
@@ -5722,13 +6280,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 543,
       "measured_disk_mb": 12515,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pgadmin",
@@ -5740,13 +6298,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-28",
+      "install_verified_date": "2026-11-30",
       "arm64_verified_date": "2026-11-28",
       "measured_ram_mb": 227,
       "measured_disk_mb": 761,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-11-28"
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "pgvector",
@@ -5758,13 +6316,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 30,
       "measured_disk_mb": 669,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pgweb",
@@ -5794,13 +6352,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 830,
       "measured_disk_mb": 1785,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "phoenix",
+      "title": "Arize Phoenix",
+      "category": "observability",
+      "license": "Elastic-2.0",
+      "repo_url": "https://github.com/Arize-ai/phoenix",
+      "website_url": "https://arize.com/docs/phoenix",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 2048,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 528,
+      "measured_disk_mb": 2176,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "photoprism",
@@ -5830,13 +6406,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 138,
       "measured_disk_mb": 1248,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "phpmyadmin",
@@ -5848,13 +6424,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 122,
       "measured_disk_mb": 1383,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pigallery2",
@@ -5866,13 +6442,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 90,
       "measured_disk_mb": 1271,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "pihole",
@@ -5884,13 +6460,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-14",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 10,
       "measured_disk_mb": 173,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "pinepods",
+      "title": "PinePods",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/madeofpendletonwool/PinePods",
+      "website_url": "https://www.pinepods.online",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 71,
+      "measured_disk_mb": 1258,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "piwigo",
@@ -5902,13 +6496,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 126,
       "measured_disk_mb": 1091,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "plane",
@@ -5938,13 +6532,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 202,
       "measured_disk_mb": 1011,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "plausible",
@@ -6082,13 +6676,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 207,
       "measured_disk_mb": 1092,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "prestashop",
@@ -6100,13 +6694,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 294,
       "measured_disk_mb": 3566,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "privatebin",
@@ -6154,13 +6748,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 110,
       "measured_disk_mb": 266,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "psitransfer",
@@ -6172,13 +6766,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 22,
       "measured_disk_mb": 266,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "psono",
@@ -6197,6 +6791,24 @@
       "measured_box": null,
       "measured_on": null,
       "content_updated": "2026-08-26"
+    },
+    {
+      "slug": "pulse",
+      "title": "Pulse",
+      "category": "monitoring",
+      "license": "MIT",
+      "repo_url": "https://github.com/rcourtman/Pulse",
+      "website_url": "https://pulserelay.pro",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 17,
+      "measured_disk_mb": 1356,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
     },
     {
       "slug": "qbittorrent",
@@ -6226,13 +6838,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-11-30",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 17,
       "measured_disk_mb": 278,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "quickwit",
@@ -6244,13 +6856,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 8192,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 21,
       "measured_disk_mb": 625,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "radarr",
@@ -6379,6 +6991,24 @@
       "content_updated": "2026-11-07"
     },
     {
+      "slug": "redisinsight",
+      "title": "Redis Insight",
+      "category": "database-admin",
+      "license": "SSPL-1.0",
+      "repo_url": "https://github.com/redis/RedisInsight",
+      "website_url": "https://redis.io/insight/",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 292,
+      "measured_disk_mb": 881,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "redmine",
       "title": "Redmine",
       "category": "project-management",
@@ -6460,13 +7090,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 402,
-      "measured_disk_mb": 1994,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 1054,
+      "measured_disk_mb": 1997,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-11-30",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "roundcube",
@@ -6496,13 +7126,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 251,
       "measured_disk_mb": 791,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "rundeck",
+      "title": "Rundeck",
+      "category": "workflow-automation",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/rundeck/rundeck",
+      "website_url": "https://www.rundeck.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 4096,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 1675,
+      "measured_disk_mb": 1066,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "rustdesk",
@@ -6514,13 +7162,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 3,
       "measured_disk_mb": 19,
       "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0",
       "measured_on": "2026-10-12",
-      "content_updated": "2026-10-12"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "rustypaste",
@@ -6532,13 +7180,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 3,
       "measured_disk_mb": 16,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "rybbit",
@@ -6550,13 +7198,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1665,
       "measured_disk_mb": 4053,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-18"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "ryot",
@@ -6568,13 +7216,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 290,
       "measured_disk_mb": 1507,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "sabnzbd",
@@ -6622,13 +7270,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 171,
       "measured_disk_mb": 4822,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "screego",
@@ -6649,6 +7297,24 @@
       "content_updated": "2026-11-07"
     },
     {
+      "slug": "scrutiny",
+      "title": "Scrutiny",
+      "category": "monitoring",
+      "license": "MIT",
+      "repo_url": "https://github.com/AnalogJ/scrutiny",
+      "website_url": "https://github.com/AnalogJ/scrutiny",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 64,
+      "measured_disk_mb": 467,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-07"
+    },
+    {
       "slug": "sdns",
       "title": "SDNS",
       "category": "network-wide-ad-blocking",
@@ -6658,13 +7324,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 19,
       "measured_disk_mb": 74,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "seafile",
@@ -6694,13 +7360,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 106,
       "measured_disk_mb": 429,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "seatable",
+      "title": "SeaTable",
+      "category": "no-code-database",
+      "license": "Proprietary (dtable-server and Enterprise Edition) with Apache-2.0 and AGPL-3.0 components",
+      "repo_url": "https://github.com/seatable/seatable",
+      "website_url": "https://seatable.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 8192,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 2271,
+      "measured_disk_mb": 4579,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "seerr",
@@ -6712,13 +7396,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 180,
       "measured_disk_mb": 1282,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "semaphore",
@@ -6730,13 +7414,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 11,
       "measured_disk_mb": 1384,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "sentry",
@@ -6766,13 +7450,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 26,
       "measured_disk_mb": 262,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "shaarli",
@@ -6802,13 +7486,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 5,
       "measured_disk_mb": 49,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "shlink",
@@ -6826,7 +7510,7 @@
       "measured_disk_mb": 444,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "signoz",
@@ -6847,6 +7531,24 @@
       "content_updated": "2026-08-28"
     },
     {
+      "slug": "sillytavern",
+      "title": "SillyTavern",
+      "category": "ai-chat-interfaces",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/SillyTavern/SillyTavern",
+      "website_url": "https://sillytavern.app",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 125,
+      "measured_disk_mb": 835,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "silverbullet",
       "title": "SilverBullet",
       "category": "notes",
@@ -6856,13 +7558,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 3,
       "measured_disk_mb": 1151,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "sim",
@@ -6874,13 +7576,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 877,
       "measured_disk_mb": 7871,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "siyuan",
@@ -6899,6 +7601,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
       "content_updated": "2026-10-17"
+    },
+    {
+      "slug": "slink",
+      "title": "Slink",
+      "category": "file-sharing",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/andrii-kryvoviaz/slink",
+      "website_url": "https://docs.slinkapp.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 179,
+      "measured_disk_mb": 773,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "snipe-it",
@@ -6928,13 +7648,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-08-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "solidinvoice",
@@ -6946,13 +7666,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 1803,
       "measured_disk_mb": 633,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "solidtime",
@@ -7036,13 +7756,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 8,
       "measured_disk_mb": 69,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "sourcebot",
+      "title": "Sourcebot",
+      "category": "developer-tools",
+      "license": "MIT core with proprietary enterprise modules",
+      "repo_url": "https://github.com/sourcebot-dev/sourcebot",
+      "website_url": "https://sourcebot.dev",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 4096,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 730,
+      "measured_disk_mb": 2810,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "sparkyfitness",
@@ -7054,13 +7792,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 527,
       "measured_disk_mb": 1677,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "speedtest-tracker",
@@ -7072,13 +7810,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 110,
       "measured_disk_mb": 362,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "spoolman",
@@ -7108,12 +7846,12 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": 10,
-      "measured_disk_mb": 396,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2",
-      "measured_on": "2026-08-28",
+      "measured_ram_mb": 15,
+      "measured_disk_mb": 563,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
       "content_updated": "2026-08-28"
     },
     {
@@ -7126,13 +7864,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 13,
       "measured_disk_mb": 190,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "stirling-pdf",
@@ -7150,7 +7888,7 @@
       "measured_disk_mb": 3454,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-11-30"
     },
     {
       "slug": "strapi",
@@ -7198,13 +7936,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 121,
-      "measured_disk_mb": 2148,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
-      "measured_on": "2026-11-12",
-      "content_updated": "2026-08-08"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 280,
+      "measured_disk_mb": 2197,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "supabase",
@@ -7225,6 +7963,24 @@
       "content_updated": "2026-07-15"
     },
     {
+      "slug": "super-productivity",
+      "title": "Super Productivity",
+      "category": "time-tracking",
+      "license": "MIT",
+      "repo_url": "https://github.com/super-productivity/super-productivity",
+      "website_url": "https://super-productivity.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 128,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 6,
+      "measured_disk_mb": 308,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "superset",
       "title": "Apache Superset",
       "category": "business-intelligence",
@@ -7234,13 +7990,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 949,
-      "measured_disk_mb": 6158,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
-      "measured_on": "2026-10-14",
-      "content_updated": "2026-10-14"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 964,
+      "measured_disk_mb": 3846,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "supertokens",
@@ -7252,13 +8008,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 244,
       "measured_disk_mb": 1151,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "sure",
@@ -7270,13 +8026,49 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 775,
       "measured_disk_mb": 2134,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "surrealdb",
+      "title": "SurrealDB",
+      "category": "backend-baas",
+      "license": "BSL-1.1",
+      "repo_url": "https://github.com/surrealdb/surrealdb",
+      "website_url": "https://surrealdb.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 70,
+      "measured_disk_mb": 462,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "suwayomi",
+      "title": "Suwayomi",
+      "category": "e-books-comics",
+      "license": "MPL-2.0",
+      "repo_url": "https://github.com/Suwayomi/Suwayomi-Server",
+      "website_url": "https://github.com/Suwayomi/Suwayomi-Server",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 502,
+      "measured_disk_mb": 2080,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "swetrix",
@@ -7288,13 +8080,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": "2026-11-27",
       "measured_ram_mb": 654,
       "measured_disk_mb": 6211,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-27",
-      "content_updated": "2026-11-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "synapse",
@@ -7369,6 +8161,24 @@
       "content_updated": "2026-09-27"
     },
     {
+      "slug": "tautulli",
+      "title": "Tautulli",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "repo_url": "https://github.com/Tautulli/Tautulli",
+      "website_url": "https://tautulli.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 80,
+      "measured_disk_mb": 300,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
       "slug": "teable",
       "title": "Teable",
       "category": "no-code-database",
@@ -7378,13 +8188,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 1586,
       "measured_disk_mb": 4236,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "teampass",
@@ -7432,13 +8242,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 208,
       "measured_disk_mb": 1418,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "teslamate",
+      "title": "TeslaMate",
+      "category": "home-automation",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/teslamate-org/teslamate",
+      "website_url": "https://docs.teslamate.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 534,
+      "measured_disk_mb": 2950,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "timetagger",
@@ -7468,13 +8296,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 55,
       "measured_disk_mb": 656,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "tinyauth",
@@ -7529,6 +8357,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
       "content_updated": "2026-10-17"
+    },
+    {
+      "slug": "traccar",
+      "title": "Traccar",
+      "category": "home-automation",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/traccar/traccar",
+      "website_url": "https://www.traccar.org",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 268,
+      "measured_disk_mb": 486,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "traefik",
@@ -7666,13 +8512,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 69,
       "measured_disk_mb": 500,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "tuwunel",
@@ -7720,13 +8566,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 29,
       "measured_disk_mb": 1221,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "umami",
@@ -7745,6 +8591,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-14",
       "content_updated": "2026-09-27"
+    },
+    {
+      "slug": "unleash",
+      "title": "Unleash",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/Unleash/unleash",
+      "website_url": "https://www.getunleash.io",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 1024,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 129,
+      "measured_disk_mb": 1205,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "uptime-kuma",
@@ -7774,13 +8638,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 14,
       "measured_disk_mb": 266,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "vault",
@@ -7792,13 +8656,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 23,
       "measured_disk_mb": 731,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "vaultwarden",
@@ -7828,13 +8692,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 102,
       "measured_disk_mb": 333,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-12",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "vespa",
@@ -7846,13 +8710,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2168,
       "measured_disk_mb": 3471,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "victoriametrics",
@@ -7864,13 +8728,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 30,
       "measured_disk_mb": 55,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-19",
-      "content_updated": "2026-10-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "vikunja",
@@ -7918,13 +8782,13 @@
       "is_docker_ready": false,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": 372,
-      "measured_disk_mb": 2132,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-28",
-      "content_updated": "2026-08-04"
+      "measured_ram_mb": 473,
+      "measured_disk_mb": 2207,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wakapi",
@@ -7936,13 +8800,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 23,
       "measured_disk_mb": 69,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-07",
-      "content_updated": "2026-11-07"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wallabag",
@@ -7954,13 +8818,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 58,
       "measured_disk_mb": 472,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-28",
-      "content_updated": "2026-09-19"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wallos",
@@ -7990,13 +8854,49 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 187,
       "measured_disk_mb": 1285,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "warpgate",
+      "title": "Warpgate",
+      "category": "security",
+      "license": "Apache-2.0",
+      "repo_url": "https://github.com/warp-tech/warpgate",
+      "website_url": "https://warpgate.null.page",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 14,
+      "measured_disk_mb": 255,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "warracker",
+      "title": "Warracker",
+      "category": "inventory",
+      "license": "AGPL-3.0",
+      "repo_url": "https://github.com/sassanix/Warracker",
+      "website_url": "https://warracker.com",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 512,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-07",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 150,
+      "measured_disk_mb": 694,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-07",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wastebin",
@@ -8008,13 +8908,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 4,
       "measured_disk_mb": 22,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-06",
-      "content_updated": "2026-11-06"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wbo",
@@ -8062,13 +8962,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1024,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 43,
       "measured_disk_mb": 292,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1",
       "measured_on": "2026-10-16",
-      "content_updated": "2026-10-17"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wekan",
@@ -8080,13 +8980,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 2048,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-28",
-      "arm64_verified_date": "2026-11-28",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 188,
       "measured_disk_mb": 1274,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
       "measured_on": "2026-11-28",
-      "content_updated": "2026-11-28"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wg-easy",
@@ -8098,12 +8998,12 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-09-28",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
-      "measured_ram_mb": 172,
-      "measured_disk_mb": 294,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-28",
+      "measured_ram_mb": 40,
+      "measured_disk_mb": 307,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
       "content_updated": "2026-09-19"
     },
     {
@@ -8116,13 +9016,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 8,
       "measured_disk_mb": 89,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wger",
@@ -8134,13 +9034,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 1536,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": 917,
       "measured_disk_mb": 3037,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "whodb",
@@ -8152,13 +9052,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 94,
       "measured_disk_mb": 218,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wiki-js",
@@ -8188,13 +9088,31 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
-      "measured_ram_mb": 933,
-      "measured_disk_mb": 14205,
-      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
-      "measured_on": "2026-09-28",
-      "content_updated": "2026-09-18"
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
+      "measured_ram_mb": 842,
+      "measured_disk_mb": 15964,
+      "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
+    },
+    {
+      "slug": "wizarr",
+      "title": "Wizarr",
+      "category": "media-automation",
+      "license": "MIT",
+      "repo_url": "https://github.com/wizarrrr/wizarr",
+      "website_url": "https://docs.wizarr.dev",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 121,
+      "measured_disk_mb": 360,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "woodpecker",
@@ -8206,13 +9124,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 25,
       "measured_disk_mb": 157,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-24",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wordpress",
@@ -8242,13 +9160,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 128,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 59,
       "measured_disk_mb": 187,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2",
       "measured_on": "2026-10-25",
-      "content_updated": "2026-10-25"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "writefreely",
@@ -8260,13 +9178,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 16,
       "measured_disk_mb": 83,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "wud",
@@ -8332,13 +9250,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 64,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 8,
       "measured_disk_mb": 123,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-08",
-      "content_updated": "2026-11-08"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "yourls",
@@ -8386,13 +9304,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 4096,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 2793,
       "measured_disk_mb": 4615,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3",
       "measured_on": "2026-11-14",
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "zerobyte",
@@ -8422,13 +9340,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 512,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
-      "arm64_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": "2026-12-08",
       "measured_ram_mb": 386,
       "measured_disk_mb": 1681,
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
-      "content_updated": "2026-09-29"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "zitadel",
@@ -8458,13 +9376,13 @@
       "is_docker_ready": true,
       "documented_min_ram_mb": 256,
       "install_verified_os": "Ubuntu 26.04",
-      "install_verified_date": "2026-11-27",
+      "install_verified_date": "2026-12-08",
       "arm64_verified_date": null,
       "measured_ram_mb": null,
       "measured_disk_mb": null,
       "measured_box": null,
       "measured_on": null,
-      "content_updated": "2026-09-27"
+      "content_updated": "2026-12-08"
     },
     {
       "slug": "zot",
@@ -8501,6 +9419,24 @@
       "measured_box": "GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1",
       "measured_on": "2026-09-29",
       "content_updated": "2026-09-29"
+    },
+    {
+      "slug": "zwave-js-ui",
+      "title": "Z-Wave JS UI",
+      "category": "home-automation",
+      "license": "MIT",
+      "repo_url": "https://github.com/zwave-js/zwave-js-ui",
+      "website_url": "https://zwave-js.github.io/zwave-js-ui",
+      "is_docker_ready": true,
+      "documented_min_ram_mb": 256,
+      "install_verified_os": "Ubuntu 26.04",
+      "install_verified_date": "2026-12-08",
+      "arm64_verified_date": null,
+      "measured_ram_mb": 114,
+      "measured_disk_mb": 413,
+      "measured_box": "GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.10.1",
+      "measured_on": "2026-12-08",
+      "content_updated": "2026-12-08"
     }
   ]
 }

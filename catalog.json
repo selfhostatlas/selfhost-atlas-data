@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T00:34:26.638Z",
+  "generated_at": "2026-12-08T10:34:10.953Z",
   "license": "CC-BY-4.0",
   "attribution": "SelfHost Atlas — https://selfhostatlas.com",
-  "record_count": 472,
+  "record_count": 524,
   "records": [
     {
       "slug": "2fauth",
@@ -360,6 +360,22 @@
       ]
     },
     {
+      "slug": "baby-buddy",
+      "title": "Baby Buddy",
+      "category": "fitness",
+      "license": "BSD-2-Clause",
+      "stack": [
+        "Python",
+        "Django",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "backrest",
       "title": "Backrest",
       "category": "backup",
@@ -528,6 +544,21 @@
       ]
     },
     {
+      "slug": "blinko",
+      "title": "Blinko",
+      "category": "notes",
+      "license": "GPL-3.0",
+      "stack": [
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "blocky",
       "title": "Blocky",
       "category": "network-wide-ad-blocking",
@@ -572,6 +603,22 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "bookorbit",
+      "title": "BookOrbit",
+      "category": "e-books-comics",
+      "license": "AGPL-3.0",
+      "stack": [
+        "TypeScript",
+        "NestJS",
+        "Vue"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
       "alternative_to_saas": []
     },
     {
@@ -657,6 +704,22 @@
       "is_docker_ready": true,
       "difficulty": 3,
       "documented_min_ram_mb": 8192,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "bytebase",
+      "title": "Bytebase",
+      "category": "database-admin",
+      "license": "MIT core with proprietary enterprise modules",
+      "stack": [
+        "Go",
+        "React",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 4096,
       "alternative_to_saas": []
     },
     {
@@ -768,6 +831,21 @@
       "is_docker_ready": true,
       "difficulty": 1,
       "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "chartdb",
+      "title": "ChartDB",
+      "category": "database-admin",
+      "license": "AGPL-3.0",
+      "stack": [
+        "TypeScript",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
       "alternative_to_saas": []
     },
     {
@@ -1021,6 +1099,39 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "coroot",
+      "title": "Coroot",
+      "category": "observability",
+      "license": "Apache-2.0",
+      "stack": [
+        "Go",
+        "Vue",
+        "ClickHouse",
+        "Prometheus"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 4096,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "crawl4ai",
+      "title": "Crawl4AI",
+      "category": "developer-tools",
+      "license": "Apache-2.0 (with an attribution clause)",
+      "stack": [
+        "Python",
+        "Playwright",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 4096,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "crowdsec",
       "title": "CrowdSec",
       "category": "security",
@@ -1048,6 +1159,21 @@
       "is_docker_ready": true,
       "difficulty": 1,
       "documented_min_ram_mb": 64,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "dagu",
+      "title": "Dagu",
+      "category": "workflow-automation",
+      "license": "GPL-3.0",
+      "stack": [
+        "Go",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 256,
       "alternative_to_saas": []
     },
     {
@@ -1096,6 +1222,22 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "dawarich",
+      "title": "Dawarich",
+      "category": "fitness",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Ruby on Rails",
+        "PostGIS",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
       "alternative_to_saas": []
     },
     {
@@ -1196,6 +1338,24 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "dispatcharr",
+      "title": "Dispatcharr",
+      "category": "media-server",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 2048,
       "alternative_to_saas": []
     },
     {
@@ -1578,6 +1738,22 @@
       ]
     },
     {
+      "slug": "element-web",
+      "title": "Element Web",
+      "category": "team-chat",
+      "license": "AGPL-3.0-or-later OR GPL-3.0-or-later (commercial license also offered)",
+      "stack": [
+        "TypeScript",
+        "React",
+        "nginx"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "emby",
       "title": "Emby",
       "category": "media-server",
@@ -1869,6 +2045,23 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "fittrackee",
+      "title": "FitTrackee",
+      "category": "fitness",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "Flask",
+        "Vue",
+        "PostGIS"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "flarum",
       "title": "Flarum",
       "category": "forum",
@@ -1881,6 +2074,36 @@
       "is_self_hostable": true,
       "is_docker_ready": false,
       "difficulty": 3,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "flatnotes",
+      "title": "flatnotes",
+      "category": "notes",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "Vue"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 128,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "flipt",
+      "title": "Flipt",
+      "category": "developer-tools",
+      "license": "FCL-1.0-MIT",
+      "stack": [
+        "Go",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
       "documented_min_ram_mb": 512,
       "alternative_to_saas": []
     },
@@ -2015,6 +2238,20 @@
       "is_docker_ready": true,
       "difficulty": 3,
       "documented_min_ram_mb": 4096,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "frp",
+      "title": "frp",
+      "category": "vpn-mesh-networking",
+      "license": "Apache-2.0",
+      "stack": [
+        "Go"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 256,
       "alternative_to_saas": []
     },
     {
@@ -2326,6 +2563,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "gonic",
+      "title": "gonic",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "stack": [
+        "Go",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 128,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "goose",
       "title": "goose",
       "category": "ai-coding-agents",
@@ -2485,6 +2737,22 @@
       "is_docker_ready": false,
       "difficulty": 1,
       "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "guacamole",
+      "title": "Apache Guacamole",
+      "category": "security",
+      "license": "Apache-2.0",
+      "stack": [
+        "Java",
+        "C",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
     },
     {
@@ -2683,6 +2951,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "homebridge",
+      "title": "Homebridge",
+      "category": "home-automation",
+      "license": "Apache-2.0",
+      "stack": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "homepage",
       "title": "Homepage",
       "category": "dashboards",
@@ -2727,6 +3010,21 @@
       "is_docker_ready": true,
       "difficulty": 3,
       "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "hortusfox",
+      "title": "HortusFox",
+      "category": "inventory",
+      "license": "MIT",
+      "stack": [
+        "PHP",
+        "MariaDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
       "alternative_to_saas": []
     },
     {
@@ -2802,6 +3100,22 @@
       "alternative_to_saas": [
         "quickbooks"
       ]
+    },
+    {
+      "slug": "ihatemoney",
+      "title": "I Hate Money",
+      "category": "personal-finance",
+      "license": "BSD-3-Clause style with an added beer clause",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
     },
     {
       "slug": "immich",
@@ -2939,6 +3253,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "jaeger",
+      "title": "Jaeger",
+      "category": "observability",
+      "license": "Apache-2.0",
+      "stack": [
+        "Go",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "jan",
       "title": "Jan",
       "category": "ai-chat-interfaces",
@@ -2967,6 +3296,23 @@
       "is_docker_ready": true,
       "difficulty": 3,
       "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "jelu",
+      "title": "Jelu",
+      "category": "e-books-comics",
+      "license": "MIT",
+      "stack": [
+        "Kotlin",
+        "Spring Boot",
+        "Vue",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 512,
       "alternative_to_saas": []
     },
     {
@@ -3032,6 +3378,22 @@
       "alternative_to_saas": [
         "obsidian"
       ]
+    },
+    {
+      "slug": "kafka-ui",
+      "title": "Kafbat UI",
+      "category": "database-admin",
+      "license": "Apache-2.0",
+      "stack": [
+        "Java",
+        "Spring",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
     },
     {
       "slug": "kamal",
@@ -3254,6 +3616,22 @@
       "alternative_to_saas": [
         "spotify"
       ]
+    },
+    {
+      "slug": "koillection",
+      "title": "Koillection",
+      "category": "inventory",
+      "license": "MIT",
+      "stack": [
+        "PHP",
+        "Symfony",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
     },
     {
       "slug": "komga",
@@ -3825,6 +4203,22 @@
       ]
     },
     {
+      "slug": "lubelogger",
+      "title": "LubeLogger",
+      "category": "inventory",
+      "license": "MIT",
+      "stack": [
+        "C#",
+        ".NET",
+        "LiteDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "lychee",
       "title": "Lychee",
       "category": "photo-backup-gallery",
@@ -3890,6 +4284,22 @@
       "alternative_to_saas": [
         "google-workspace"
       ]
+    },
+    {
+      "slug": "maintainerr",
+      "title": "Maintainerr",
+      "category": "media-automation",
+      "license": "MIT",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
     },
     {
       "slug": "manticore",
@@ -4130,6 +4540,20 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "meshcentral",
+      "title": "MeshCentral",
+      "category": "security",
+      "license": "Apache-2.0",
+      "stack": [
+        "Node.js"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "metabase",
       "title": "Metabase",
       "category": "business-intelligence",
@@ -4275,6 +4699,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "music-assistant",
+      "title": "Music Assistant",
+      "category": "media-server",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "FFmpeg"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "mybb",
       "title": "MyBB",
       "category": "forum",
@@ -4321,6 +4760,22 @@
       "alternative_to_saas": [
         "spotify"
       ]
+    },
+    {
+      "slug": "netalertx",
+      "title": "NetAlertX",
+      "category": "monitoring",
+      "license": "GPL-3.0",
+      "stack": [
+        "Python",
+        "PHP",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
     },
     {
       "slug": "netbird",
@@ -4370,6 +4825,23 @@
       "alternative_to_saas": [
         "datadog"
       ]
+    },
+    {
+      "slug": "new-api",
+      "title": "New API",
+      "category": "ai-chat-interfaces",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Go",
+        "React",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
     },
     {
       "slug": "nextcloud",
@@ -4742,6 +5214,22 @@
         "microsoft-365",
         "google-workspace"
       ]
+    },
+    {
+      "slug": "open-notebook",
+      "title": "Open Notebook",
+      "category": "ai-chat-interfaces",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "Next.js",
+        "SurrealDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
     },
     {
       "slug": "open-webui",
@@ -5363,6 +5851,22 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "phoenix",
+      "title": "Arize Phoenix",
+      "category": "observability",
+      "license": "Elastic-2.0",
+      "stack": [
+        "Python",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "photoprism",
       "title": "PhotoPrism",
       "category": "photo-backup-gallery",
@@ -5438,6 +5942,22 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "pinepods",
+      "title": "PinePods",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "stack": [
+        "Rust",
+        "PostgreSQL",
+        "Valkey"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
     },
     {
@@ -5727,6 +6247,22 @@
       ]
     },
     {
+      "slug": "pulse",
+      "title": "Pulse",
+      "category": "monitoring",
+      "license": "MIT",
+      "stack": [
+        "Go",
+        "React",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "qbittorrent",
       "title": "qBittorrent",
       "category": "media-automation",
@@ -5885,6 +6421,22 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "redisinsight",
+      "title": "Redis Insight",
+      "category": "database-admin",
+      "license": "SSPL-1.0",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "React"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "redmine",
       "title": "Redmine",
       "category": "project-management",
@@ -5995,6 +6547,22 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "rundeck",
+      "title": "Rundeck",
+      "category": "workflow-automation",
+      "license": "Apache-2.0",
+      "stack": [
+        "Java",
+        "Groovy",
+        "Vue"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 4096,
       "alternative_to_saas": []
     },
     {
@@ -6131,6 +6699,22 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "scrutiny",
+      "title": "Scrutiny",
+      "category": "monitoring",
+      "license": "MIT",
+      "stack": [
+        "Go",
+        "Angular",
+        "InfluxDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "sdns",
       "title": "SDNS",
       "category": "network-wide-ad-blocking",
@@ -6176,6 +6760,24 @@
       "difficulty": 1,
       "documented_min_ram_mb": 512,
       "alternative_to_saas": []
+    },
+    {
+      "slug": "seatable",
+      "title": "SeaTable",
+      "category": "no-code-database",
+      "license": "Proprietary (dtable-server and Enterprise Edition) with Apache-2.0 and AGPL-3.0 components",
+      "stack": [
+        "Python",
+        "JavaScript",
+        "MariaDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 3,
+      "documented_min_ram_mb": 8192,
+      "alternative_to_saas": [
+        "airtable"
+      ]
     },
     {
       "slug": "seerr",
@@ -6308,6 +6910,21 @@
       ]
     },
     {
+      "slug": "sillytavern",
+      "title": "SillyTavern",
+      "category": "ai-chat-interfaces",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Node.js",
+        "JavaScript"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "silverbullet",
       "title": "SilverBullet",
       "category": "notes",
@@ -6363,6 +6980,23 @@
         "notion",
         "obsidian"
       ]
+    },
+    {
+      "slug": "slink",
+      "title": "Slink",
+      "category": "file-sharing",
+      "license": "AGPL-3.0",
+      "stack": [
+        "PHP",
+        "Symfony",
+        "SvelteKit",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
     },
     {
       "slug": "snipe-it",
@@ -6489,6 +7123,24 @@
       "is_docker_ready": true,
       "difficulty": 2,
       "documented_min_ram_mb": 64,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "sourcebot",
+      "title": "Sourcebot",
+      "category": "developer-tools",
+      "license": "MIT core with proprietary enterprise modules",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Go",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 4096,
       "alternative_to_saas": []
     },
     {
@@ -6654,6 +7306,21 @@
       ]
     },
     {
+      "slug": "super-productivity",
+      "title": "Super Productivity",
+      "category": "time-tracking",
+      "license": "MIT",
+      "stack": [
+        "TypeScript",
+        "Angular"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 128,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "superset",
       "title": "Apache Superset",
       "category": "business-intelligence",
@@ -6700,6 +7367,36 @@
       "is_self_hostable": true,
       "is_docker_ready": true,
       "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "surrealdb",
+      "title": "SurrealDB",
+      "category": "backend-baas",
+      "license": "BSL-1.1",
+      "stack": [
+        "Rust",
+        "RocksDB"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "suwayomi",
+      "title": "Suwayomi",
+      "category": "e-books-comics",
+      "license": "MPL-2.0",
+      "stack": [
+        "Kotlin",
+        "Java"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
       "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
     },
@@ -6792,6 +7489,21 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "tautulli",
+      "title": "Tautulli",
+      "category": "media-server",
+      "license": "GPL-3.0",
+      "stack": [
+        "Python",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "teable",
       "title": "Teable",
       "category": "no-code-database",
@@ -6853,6 +7565,23 @@
       "is_docker_ready": true,
       "difficulty": 4,
       "documented_min_ram_mb": 2048,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "teslamate",
+      "title": "TeslaMate",
+      "category": "home-automation",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Elixir",
+        "PostgreSQL",
+        "Grafana",
+        "MQTT"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
       "alternative_to_saas": []
     },
     {
@@ -6936,6 +7665,20 @@
       "alternative_to_saas": [
         "retool"
       ]
+    },
+    {
+      "slug": "traccar",
+      "title": "Traccar",
+      "category": "home-automation",
+      "license": "Apache-2.0",
+      "stack": [
+        "Java"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
     },
     {
       "slug": "traefik",
@@ -7142,6 +7885,23 @@
       "alternative_to_saas": [
         "google-analytics"
       ]
+    },
+    {
+      "slug": "unleash",
+      "title": "Unleash",
+      "category": "developer-tools",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "React",
+        "PostgreSQL"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 1024,
+      "alternative_to_saas": []
     },
     {
       "slug": "uptime-kuma",
@@ -7370,6 +8130,39 @@
       "alternative_to_saas": []
     },
     {
+      "slug": "warpgate",
+      "title": "Warpgate",
+      "category": "security",
+      "license": "Apache-2.0",
+      "stack": [
+        "Rust",
+        "Svelte",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
+      "slug": "warracker",
+      "title": "Warracker",
+      "category": "inventory",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "Nginx"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 512,
+      "alternative_to_saas": []
+    },
+    {
       "slug": "wastebin",
       "title": "wastebin",
       "category": "pastebin",
@@ -7554,6 +8347,22 @@
       "alternative_to_saas": [
         "zapier"
       ]
+    },
+    {
+      "slug": "wizarr",
+      "title": "Wizarr",
+      "category": "media-automation",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 1,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
     },
     {
       "slug": "woodpecker",
@@ -7830,6 +8639,22 @@
       "alternative_to_saas": [
         "slack"
       ]
+    },
+    {
+      "slug": "zwave-js-ui",
+      "title": "Z-Wave JS UI",
+      "category": "home-automation",
+      "license": "MIT",
+      "stack": [
+        "Node.js",
+        "TypeScript",
+        "Vue"
+      ],
+      "is_self_hostable": true,
+      "is_docker_ready": true,
+      "difficulty": 2,
+      "documented_min_ram_mb": 256,
+      "alternative_to_saas": []
     }
   ]
 }

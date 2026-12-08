@@ -1,97 +1,441 @@
-slug,title,idle_ram_mb,idle_disk_mb,documented_min_ram_mb,measured_on
-gotify,Gotify,5,201,256,2026-08-28
-keeweb,KeeWeb,7,77,256,2026-09-28
-kopia,Kopia,7,300,512,2026-09-28
-vaultwarden,Vaultwarden,7,374,256,2026-08-28
-gatus,Gatus,8,75,256,2026-09-28
-tinyauth,Tinyauth,8,62,256,2026-09-13
-pihole,Pi-hole,10,173,512,2026-09-28
-stalwart,Stalwart,10,396,1024,2026-08-28
-adguard-home,AdGuard Home,11,109,512,2026-09-28
-ntfy,ntfy,13,115,256,2026-08-28
-pocket-id,Pocket ID,14,112,256,2026-09-13
-traefik,Traefik,14,242,256,2026-09-28
-freshrss,FreshRSS,16,356,256,2026-09-28
-navidrome,Navidrome,16,333,256,2026-09-28
-syncthing,Syncthing,18,60,256,2026-09-28
-dokuwiki,DokuWiki,21,867,256,2026-09-28
-meilisearch,Meilisearch,25,459,1024,2026-09-28
-typesense,Typesense,29,1221,1024,2026-09-28
-authelia,Authelia,30,504,256,2026-08-28
-audiobookshelf,Audiobookshelf,37,447,512,2026-09-28
-prometheus,Prometheus,37,364,2048,2026-09-28
-gogs,Gogs,39,181,512,2026-09-28
-vikunja,Vikunja,45,568,1024,2026-09-28
-miniflux,Miniflux,49,715,256,2026-09-28
-wallabag,Wallabag,58,472,512,2026-09-28
-gitea,Gitea,79,373,512,2026-09-28
-nginx-proxy-manager,Nginx Proxy Manager,80,1822,512,2026-09-28
-node-red,Node-RED,87,970,256,2026-09-28
-bookstack,BookStack,93,1194,512,2026-09-28
-docker-mailserver,docker-mailserver,94,1167,512,2026-08-28
-wiki-js,Wiki.js,94,1416,1024,2026-09-28
-forgejo,Forgejo,100,383,512,2026-09-28
-netdata,Netdata,102,1263,256,2026-09-28
-photoprism,PhotoPrism,102,3240,2048,2026-08-28
-uptime-kuma,Uptime Kuma,104,692,512,2026-09-13
-suitecrm,SuiteCRM,105,2156,2048,2026-09-28
-mediawiki,MediaWiki,106,2188,512,2026-09-28
-odoo,Odoo,106,3470,2048,2026-09-28
-espocrm,EspoCRM,107,1844,1024,2026-09-28
-teampass,TeamPass,111,1205,1024,2026-09-28
-matomo,Matomo,138,1266,2048,2026-09-28
-passbolt,Passbolt,140,1234,2048,2026-09-28
-emby,Emby,146,1290,2048,2026-09-28
-linkding,linkding,148,566,256,2026-09-28
-firefly-iii,Firefly III,159,1972,512,2026-09-28
-grafana,Grafana,159,1450,1024,2026-09-13
-plex,Plex,164,516,2048,2026-09-28
-umami,Umami,165,1844,1024,2026-09-28
-jellyfin,Jellyfin,170,2362,1024,2026-09-28
-wg-easy,wg-easy,172,294,256,2026-09-28
-glitchtip,GlitchTip,181,1765,512,2026-09-28
-mealie,Mealie,202,1702,1024,2026-09-28
-bugsink,Bugsink,204,346,256,2026-09-28
-docuseal,DocuSeal,208,1466,1024,2026-09-28
-monica,Monica,209,1575,1024,2026-09-28
-nextcloud,Nextcloud,210,3377,1024,2026-09-28
-zitadel,Zitadel,235,1193,2048,2026-09-13
-openobserve,OpenObserve,238,556,512,2026-09-28
-actual-budget,Actual Budget,241,505,512,2026-09-28
-mattermost,Mattermost,256,2158,2048,2026-09-28
-checkmate,Checkmate,260,2658,2048,2026-09-28
-healthchecks,Healthchecks,274,1894,1024,2026-08-28
-directus,Directus,313,2034,512,2026-09-28
-anythingllm,AnythingLLM,323,4580,2048,2026-09-28
-home-assistant,Home Assistant,340,3326,2048,2026-09-28
-vtiger,Vtiger CRM,372,2132,1024,2026-09-28
-n8n,n8n,396,1700,1024,2026-09-28
-onedev,OneDev,417,1271,2048,2026-09-28
-ghostfolio,Ghostfolio,465,1978,1024,2026-09-28
-krayin,Krayin CRM,466,8238,3072,2026-09-29
-signoz,SigNoz,501,3426,4096,2026-08-28
-huginn,Huginn,510,4536,1024,2026-09-28
-nhost,Nhost,510,3137,2048,2026-09-29
-authentik,authentik,516,2277,2048,2026-08-28
-leantime,Leantime,529,2128,1024,2026-09-28
-orocrm,OroCRM,553,3782,2048,2026-09-28
-openproject,OpenProject,569,2688,4096,2026-09-28
-docmost,Docmost,592,1900,1024,2026-09-28
-plausible,Plausible,619,1393,2048,2026-09-28
-karakeep,Karakeep,679,2826,2048,2026-09-29
-taiga,Taiga,722,2855,2048,2026-09-28
-activepieces,Activepieces,858,2800,4096,2026-09-28
-dokploy,Dokploy,872,5063,2048,2026-08-28
-open-webui,Open WebUI,928,7269,2048,2026-09-28
-windmill,Windmill,933,14205,4096,2026-09-28
-plane,Plane,1112,4515,4096,2026-09-28
-librechat,LibreChat,1115,10109,2048,2026-09-28
-baserow,Baserow,1167,2318,2048,2026-09-28
-supabase,Supabase,1285,8372,4096,2026-09-28
-rocket-chat,Rocket.Chat,1290,5740,8192,2026-09-28
-nocodb,NocoDB,1557,2230,2048,2026-09-28
-rybbit,Rybbit,1665,4053,2048,2026-09-28
-immich,Immich,1940,5836,6144,2026-08-28
-mailcow,Mailcow,2220,4965,6144,2026-08-28
-twenty,Twenty,2232,2539,2048,2026-09-28
-graylog,Graylog,2998,5503,8192,2026-09-29
+slug,title,idle_ram_mb,idle_disk_mb,documented_min_ram_mb,measured_on,measured_box
+homer,Homer,2,24,64,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+chhoto-url,Chhoto URL,3,18,32,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+drawpile,Drawpile Server,3,217,128,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+lldap,LLDAP,3,93,128,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+mosquitto,Eclipse Mosquitto,3,40,64,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+rustdesk,RustDesk,3,19,256,2026-10-12,GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0
+rustypaste,rustypaste,3,16,64,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+silverbullet,SilverBullet,3,1151,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+bentopdf,BentoPDF,4,702,64,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+cyberchef,CyberChef,4,337,64,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+it-tools,IT Tools,4,81,64,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+oauth2-proxy,OAuth2 Proxy,4,67,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+screego,Screego,4,19,128,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+traggo,Traggo,4,24,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+wastebin,wastebin,4,22,64,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+yarr,yarr,4,33,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+borgmatic,borgmatic,5,419,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+fusion,Fusion,5,72,64,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+gokapi,Gokapi,5,93,128,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+microbin,MicroBin,5,204,64,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+shiori,Shiori,5,49,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+glance,Glance,6,34,128,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+gotify,Gotify,6,202,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wealthfolio,Wealthfolio,6,237,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+keeweb,KeeWeb,7,77,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+kopia,Kopia,7,300,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+mailpit,Mailpit,7,51,128,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+vaultwarden,Vaultwarden,7,374,256,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+bark-server,Bark Server,8,50,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+sonic,Sonic,8,69,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+tinyauth,Tinyauth,8,62,256,2026-09-13,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.0
+wg-portal,WireGuard Portal,8,89,128,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+yopass,Yopass,8,123,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+backrest,Backrest,9,301,128,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ezbookkeeping,ezBookkeeping,9,109,128,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+gatus,Gatus,9,75,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+gotenberg,Gotenberg,9,2101,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+caddy,Caddy,10,89,256,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+pihole,Pi-hole,10,173,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+adguard-home,AdGuard Home,11,109,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+chroma,Chroma,11,789,2048,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+domoticz,Domoticz,11,572,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+semaphore,Semaphore UI,11,1384,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+distribution,Distribution (Docker Registry),12,188,128,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+dozzle,Dozzle,12,83,128,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+headscale,Headscale,12,109,256,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+stump,Stump,12,258,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+drone,Drone,13,131,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ntfy,ntfy,13,115,256,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+step-ca,step-ca,13,190,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+docker-registry-ui,Docker Registry UI,14,117,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+urbackup,UrBackup,14,266,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+stalwart,Stalwart,15,563,1024,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+convertx,ConvertX,16,5321,1024,2026-12-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+excalidraw,Excalidraw,16,225,128,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+freshrss,FreshRSS,16,356,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+librespeed,LibreSpeed,16,817,128,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+memos,Memos,16,100,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+navidrome,Navidrome,16,333,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+rclone,rclone,16,127,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+shaarli,Shaarli,16,187,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+writefreely,WriteFreely,16,83,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+qdrant,Qdrant,17,278,1024,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+traefik,Traefik,17,239,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wallos,Wallos,17,290,128,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+blocky,Blocky,18,48,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+homebox,Homebox,18,204,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+pocket-id,Pocket ID,18,119,256,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+readeck,Readeck,18,98,256,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+portainer,Portainer CE,19,192,256,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+sdns,SDNS,19,74,128,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+livekit,LiveKit,20,126,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+openbao,OpenBao,20,295,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+qbittorrent,qBittorrent,20,329,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dokuwiki,DokuWiki,21,867,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+grocy,Grocy,21,405,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+quickwit,Quickwit,21,625,8192,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+syncthing,Syncthing,21,69,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+privatebin,PrivateBin,22,219,128,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+psitransfer,PsiTransfer,22,266,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+vault,HashiCorp Vault,23,731,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wakapi,Wakapi,23,69,128,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+opengist,Opengist,24,136,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+meilisearch,Meilisearch,25,459,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+woodpecker,Woodpecker CI,25,157,256,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+donetick,Donetick,26,126,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+manticore,Manticore Search,26,891,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+radicale,Radicale,26,178,64,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+sftpgo,SFTPGo,26,262,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+typesense,Typesense,29,1221,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+pgvector,pgvector,30,669,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+victoriametrics,VictoriaMetrics,30,55,256,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+evcc,evcc,31,129,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+tuwunel,Tuwunel,31,142,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+prometheus,Prometheus,33,372,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+pgweb,pgweb,34,908,64,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+filebrowser-quantum,FileBrowser Quantum,35,195,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+pairdrop,PairDrop,35,153,64,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+roundcube,Roundcube,36,1036,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+copyparty,copyparty,37,135,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+crowdsec,CrowdSec,38,585,256,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+gogs,Gogs,39,181,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+2fauth,2FAuth,40,202,256,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+dashy,Dashy,40,512,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+wg-easy,wg-easy,40,307,256,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+ethercalc,EtherCalc,41,2110,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+drupal,Drupal,42,1508,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+siyuan,SiYuan,42,708,512,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+wbo,WBO,42,514,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+weaviate,Weaviate,43,292,1024,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+mybb,MyBB,45,683,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+vikunja,Vikunja,45,568,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+loki,Grafana Loki,47,202,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+miniflux,Miniflux,49,715,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+kanboard,Kanboard,52,794,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+grav,Grav,54,316,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+tinode,Tinode,55,656,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+nginx-ui,Nginx UI,57,429,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wallabag,Wallabag,58,472,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+technitium-dns,Technitium DNS Server,59,389,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+workout-tracker,Workout Tracker,59,187,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+trilium,Trilium Notes,61,490,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+dbgate,DbGate,62,1201,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+metube,MeTube,62,1140,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+listmonk,listmonk,66,518,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+linkbreeze,LinkBreeze,68,395,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+sabnzbd,SABnzbd,69,271,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+tt-rss,Tiny Tiny RSS,69,742,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+tududi,tududi,69,500,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+commafeed,CommaFeed,72,420,256,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+timetagger,TimeTagger,72,412,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+sonarr,Sonarr,77,289,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+bar-assistant,Bar Assistant,78,1987,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+node-red,Node-RED,78,975,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+gitea,Gitea,79,373,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+audiobookshelf,Audiobookshelf,82,501,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+linkstack,LinkStack,83,480,256,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+pdfding,PdfDing,87,260,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+koel,Koel,88,2423,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+pigallery2,PiGallery2,90,1271,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+authelia,Authelia,92,508,256,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+zerobyte,Zerobyte,93,384,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+docker-mailserver,docker-mailserver,94,1167,512,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+whodb,WhoDB,94,218,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wiki-js,Wiki.js,94,1416,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+jackett,Jackett,96,272,256,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+changedetection-io,changedetection.io,98,1627,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+libredesk,Libredesk,98,581,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+payload,Payload,98,4205,2048,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+esphome,ESPHome,100,1102,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+forgejo,Forgejo,100,383,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+homepage,Homepage,102,347,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+verdaccio,Verdaccio,102,333,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+duplicati,Duplicati,103,683,512,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+nginx-proxy-manager,Nginx Proxy Manager,104,1870,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+uptime-kuma,Uptime Kuma,104,692,512,2026-09-13,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.0
+spoolman,Spoolman,105,359,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+yourls,YOURLS,105,1332,512,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+mediawiki,MediaWiki,106,2188,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+searxng,SearXNG,106,429,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+adminer,Adminer,107,757,128,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+apprise-api,Apprise API,108,510,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+radarr,Radarr,108,297,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+komodo,Komodo,110,3794,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+prowlarr,Prowlarr,110,266,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+shlink,Shlink,110,444,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+speedtest-tracker,Speedtest Tracker,110,362,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+synapse,Synapse,110,499,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+invoiceshelf,InvoiceShelf,111,710,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+lidarr,Lidarr,111,415,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+teampass,TeamPass,111,1205,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+wud,What's Up Docker,114,612,256,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+espocrm,EspoCRM,118,1863,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+code-server,code-server,120,1377,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+phpmyadmin,phpMyAdmin,122,1383,256,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+zot,zot,122,2634,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+arcane,Arcane,123,229,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+limesurvey,LimeSurvey,124,1856,1024,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+netdata,Netdata,124,1394,256,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+concourse,Concourse,125,2860,2048,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+piwigo,Piwigo,126,1091,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+mirotalk,MiroTalk P2P,129,591,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+owncast,Owncast,132,295,1024,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+dockge,Dockge,135,1116,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+hedgedoc,HedgeDoc,138,1304,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+phplist,phpList,138,1248,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+invidious,Invidious,140,959,2048,2026-12-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+passbolt,Passbolt,140,1234,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+clickhouse,ClickHouse,143,1157,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+retrom,Retrom,144,6723,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+emby,Emby,146,1290,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+heimdall,Heimdall,146,482,256,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+calibre-web,Calibre-Web,147,1090,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+linkding,linkding,148,566,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+librebooking,LibreBooking,151,2536,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+harbor,Harbor,153,2156,4096,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+bookstack,BookStack,154,1062,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+davis,Davis,154,1178,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+tryton,Tryton,155,1470,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+kutt,Kutt,156,471,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+drawio,draw.io,157,1208,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+answer,Apache Answer,158,202,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+akaunting,Akaunting,159,2239,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+grafana,Grafana,159,1450,1024,2026-09-13,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.0
+calibre-web-automated,Calibre-Web Automated,164,2367,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+jellyfin,Jellyfin,170,2362,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+matomo,Matomo,171,1281,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+photoprism,PhotoPrism,171,3221,2048,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+saltcorn,Saltcorn,171,4822,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+trudesk,Trudesk,171,1968,2048,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+bazarr,Bazarr,173,613,256,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+odoo,Odoo,176,3618,2048,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+firefly-iii,Firefly III,180,1738,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+part-db,Part-DB,180,1043,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+seerr,Seerr,180,1282,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+opencode,OpenCode,182,323,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+monica,Monica,183,1589,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+titra,titra,184,2760,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+umami,Umami,187,1695,1024,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wanderer,wanderer,187,1285,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wekan,WeKan,188,1274,2048,2026-11-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+homarr,Homarr,190,859,500,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+snipe-it,Snipe-IT,191,2028,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ente,Ente,192,1452,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+linkace,LinkAce,193,1560,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+milvus,Milvus,195,2419,8192,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+mealie,Mealie,202,1702,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+planka,PLANKA,202,1011,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+bugsink,Bugsink,204,346,256,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+prefect,Prefect,207,1092,1024,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+docuseal,DocuSeal,208,1466,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+temporal,Temporal,208,1418,2048,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+nextcloud,Nextcloud,210,3377,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+peertube,PeerTube,210,3786,1536,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+cloudbeaver,CloudBeaver,213,1109,4096,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+gamevault,GameVault,213,1809,2048,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+localai,LocalAI,213,1151,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+ourboard,OurBoard,213,2067,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+plex,Plex,216,516,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dolibarr,Dolibarr,217,1755,1024,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+nodebb,NodeBB,217,3014,512,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+endurain,Endurain,222,1742,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+affine,AFFiNE,223,1670,2048,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+goalert,GoAlert,227,843,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+pgadmin,pgAdmin,227,761,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+nextcloud-talk,Nextcloud Talk,229,3474,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+friendica,Friendica,231,1905,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+libresign,LibreSign,231,3559,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+nopcommerce,nopCommerce,233,1955,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+pastefy,Pastefy,233,1382,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+redmine,Redmine,234,1563,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+zitadel,Zitadel,235,1193,2048,2026-09-13,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.0
+glitchtip,GlitchTip,239,1883,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+heyform,HeyForm,239,2597,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+directus,Directus,240,1946,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+errbit,Errbit,240,2126,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+actual-budget,Actual Budget,241,505,512,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+supertokens,SuperTokens,244,1151,512,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+owncloud,ownCloud,245,316,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+grist,Grist,246,1381,1024,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+strapi,Strapi,247,6573,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+hoppscotch,Hoppscotch,249,1853,2048,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+lemmy,Lemmy,250,2646,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+pr-agent,PR-Agent,250,1253,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+rsshub,RSSHub,251,791,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+mattermost,Mattermost,256,2158,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+logto,Logto,259,2344,8192,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+papra,Papra,261,1316,512,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+gaseous,Gaseous Server,264,1742,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+opencloud,OpenCloud,270,513,512,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+librenms,LibreNMS,271,1826,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+mathesar,Mathesar,273,3412,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+opnform,OpnForm,278,1751,2048,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+lychee,Lychee,279,2710,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+fireshare,Fireshare,283,1436,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+docmost,Docmost,290,1482,1024,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+ryot,Ryot,290,1507,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+keila,Keila,291,897,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+prestashop,PrestaShop,294,3566,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+openobserve,OpenObserve,325,673,512,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+kavita,Kavita,327,859,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+password-pusher,Password Pusher,327,738,512,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+jitsi-meet,Jitsi Meet,336,1730,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+rallly,Rallly,338,1770,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+archivebox,ArchiveBox,339,4200,2048,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+home-assistant,Home Assistant,340,3326,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+bunkerweb,BunkerWeb,341,2240,8192,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+once-campfire,Campfire,345,1294,512,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+joplin-server,Joplin Server,348,1561,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+checkmate,Checkmate,368,2664,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+vtiger,Vtiger CRM,372,2132,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+onetimesecret,Onetime Secret,380,809,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+coder,Coder,381,1918,4096,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+etherpad,Etherpad,382,1299,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+evershop,EverShop,385,1880,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+zipline,Zipline,386,1681,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+n8n,n8n,396,1700,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+kener,Kener,401,845,512,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+kitchenowl,KitchenOwl,403,1408,256,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+komga,Komga,406,717,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+healthchecks,Healthchecks,407,2006,1024,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+solidtime,solidtime,424,4644,1024,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+papermerge,Papermerge DMS,427,2056,1024,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+gotosocial,GoToSocial,435,221,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+gameyfin,Gameyfin,437,1142,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+grimmory,Grimmory,442,1155,1024,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+recipesage,RecipeSage,449,4807,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+billionmail,BillionMail,452,1841,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+documenso,Documenso,453,2697,2048,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+onlyoffice,ONLYOFFICE Docs,454,4860,4096,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+easy-appointments,Easy!Appointments,455,2112,1024,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+anythingllm,AnythingLLM,457,4927,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+joomla,Joomla,458,2458,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+hermes-agent,Hermes Agent,460,4451,1024,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+misskey,Misskey,464,2989,2048,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ghostfolio,Ghostfolio,465,1978,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+krayin,Krayin CRM,466,8238,3072,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+casdoor,Casdoor,480,1499,512,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+bagisto,Bagisto,482,3397,1024,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+appflowy,AppFlowy,483,3159,2048,2026-10-12,GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0
+dependency-track,Dependency-Track,483,940,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+halo,Halo,491,1355,1024,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+faraday,Faraday,493,1962,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+norish,Norish,495,2016,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+signoz,SigNoz,501,3426,4096,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+linkwarden,Linkwarden,503,2995,4096,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+coolify,Coolify,504,2214,2048,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+nhost,Nhost,510,3137,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+kimai,Kimai,512,2409,1024,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+openhab,openHAB,512,1406,1024,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+bolt-diy,bolt.diy,518,4527,4096,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dokploy,Dokploy,520,5264,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+wordpress,WordPress,524,2813,1024,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+sparkyfitness,SparkyFitness,527,1677,512,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+leantime,Leantime,529,2128,1024,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+perplexica,Vane (formerly Perplexica),543,12515,2048,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+orocrm,OroCRM,553,3782,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+collabora,Collabora Online,571,2133,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+seafile,Seafile,577,4642,2048,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+nocobase,NocoBase,592,2013,2048,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+tooljet,ToolJet,607,6156,4096,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+litellm,LiteLLM,610,2359,1024,2026-10-12,GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0
+plausible,Plausible,619,1393,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+onedev,OneDev,637,1271,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ofbiz,Apache OFBiz,640,1161,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+glpi,GLPI,641,2996,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+ghost,Ghost,645,2439,1024,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+swetrix,Swetrix,654,6211,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+hyperdx,HyperDX (ClickStack),663,2897,2048,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+solr,Apache Solr,688,1075,1024,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+frigate,Frigate,691,8307,4096,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+flowise,Flowise,697,9525,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+inventree,InvenTree,697,2714,1024,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+jenkins,Jenkins,714,760,256,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+lobehub,LobeHub,718,3597,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+defectdojo,DefectDojo,740,2102,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+xwiki,XWiki,740,3053,2048,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+sure,Sure,775,2134,1024,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+docling-serve,Docling Serve,780,7216,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+mautic,Mautic,783,4450,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+idempiere,iDempiere,816,2930,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+stirling-pdf,Stirling-PDF,818,3454,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+phase,Phase,830,1785,2048,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+erpnext,ERPNext,832,5598,4096,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+karakeep,Karakeep,837,3993,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+mastodon,Mastodon,849,2161,2048,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+llama-cpp,llama.cpp,850,1517,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+activepieces,Activepieces,858,2800,4096,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+tandoor,Tandoor Recipes,858,1910,1024,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+sim,Sim,877,7871,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dittofeed,Dittofeed,878,4978,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+lightdash,Lightdash,894,14623,4096,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+taiga,Taiga,894,3158,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+booklore,BookLore,908,934,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+chatwoot,Chatwoot,908,3631,4096,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+wger,wger,917,3037,1536,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+open-webui,Open WebUI,928,7269,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+windmill,Windmill,933,14205,4096,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+huginn,Huginn,940,4692,1024,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+openmeetings,Apache OpenMeetings,950,4170,4096,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+discourse,Discourse,958,6004,1024,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+superset,Apache Superset,964,3846,2048,2026-12-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+gocd,GoCD,966,1034,1024,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+authentik,authentik,968,2331,2048,2026-10-24,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+frappe-crm,Frappe CRM,970,8456,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+infisical,Infisical,995,3374,4096,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+formbricks,Formbricks,1014,4385,4096,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+checkmk,Checkmk,1019,2764,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+invoiceninja,Invoice Ninja,1034,5676,2048,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.0
+romm,RomM,1054,1997,2048,2026-11-30,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+appsmith,Appsmith,1057,4111,8192,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+airflow,Apache Airflow,1076,3948,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+lago,Lago,1077,4976,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+plane,Plane,1112,4515,4096,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+librechat,LibreChat,1115,10109,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+supabase,Supabase,1134,9123,4096,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+openclaw,OpenClaw,1144,2752,2048,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+saleor,Saleor,1152,2081,4096,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+kestra,Kestra,1180,8292,4096,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+novu,Novu,1199,7650,3072,2026-11-07,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+agent-zero,Agent Zero,1201,11978,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+langflow,Langflow,1229,3452,2048,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+rocket-chat,Rocket.Chat,1290,5740,8192,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+hertzbeat,Apache HertzBeat,1330,1647,2048,2026-10-25,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.2
+netbox,NetBox,1361,1708,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+lowcoder,Lowcoder,1377,3340,2048,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+elasticsearch,Elasticsearch,1414,2156,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+baserow,Baserow,1454,2355,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dataease,DataEase,1569,1996,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+teable,Teable,1586,4236,4096,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+openproject,OpenProject,1613,2708,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+rybbit,Rybbit,1665,4053,2048,2026-09-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+metabase,Metabase,1704,3129,2048,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+maxkb,MaxKB,1732,4836,8192,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+opensearch,OpenSearch,1797,5006,4096,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+solidinvoice,SolidInvoice,1803,633,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+killbill,Kill Bill,1833,2761,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+twenty,Twenty,1879,2504,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+nocodb,NocoDB,1902,2320,2048,2026-11-12,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+immich,Immich,1940,5836,6144,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+tube-archivist,Tube Archivist,2095,3124,2048,2026-10-19,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+sonarqube,SonarQube Community Build,2147,3771,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+penpot,Penpot,2150,5163,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+vespa,Vespa,2168,3471,4096,2026-11-08,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+mailcow,Mailcow,2220,4965,6144,2026-08-28,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.7.2
+mediacms,MediaCMS,2254,2766,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+nexus-repository,Nexus Repository,2269,1728,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+dify,Dify,2351,11369,4096,2026-11-30,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+appwrite,Appwrite,2457,15941,4096,2026-11-27,GCP e2-standard-2 · Ubuntu 26.04
+langfuse,Langfuse,2657,5293,4096,2026-10-12,GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0
+zammad,Zammad,2793,4615,4096,2026-11-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+budibase,Budibase,2842,4525,6144,2026-10-16,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+redash,Redash,2918,3055,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+graylog,Graylog,2998,5503,8192,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+zulip,Zulip,3259,5129,4096,2026-09-29,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.8.1
+gitlab,GitLab CE,3589,5218,16384,2026-11-30,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.10.1
+huly,Huly,3699,9813,8192,2026-10-14,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.1
+mayan-edms,Mayan EDMS,3842,3512,4096,2026-11-06,GCP e2-standard-2 · Ubuntu 26.04 LTS · Docker 29.9.3
+sentry,Sentry,13284,14609,16384,2026-10-13,GCP e2-standard-4 · Ubuntu 26.04 LTS · Docker 29.9.0
+posthog,PostHog,16824,27324,16384,2026-10-13,GCP e2-standard-8 · Ubuntu 26.04 LTS · Docker 29.9.0
